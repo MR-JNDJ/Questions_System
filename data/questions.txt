@@ -1,0 +1,4243 @@
+[1][单项选择题][大数据应用与服务][易][Kafka][A]
+1. 下列关于topic和partition的描述，错误的是（）。
+A. Kafka中消息是以partition进行分类的
+B. 与partition不同，topic是逻辑上的概念而非物理上的概念
+C. 每个partition对应于一个 log文件
+D. 一个partition分为多个segment
+
+[2][单项选择题][大数据应用与服务][中][Kafka][C]
+2. 当Kafka中日志片段大小达到（）时，当前日志片段会被关闭。
+A. 1M
+B. 100M
+C. 1GB
+D. 10GB
+
+[3][单项选择题][大数据应用与服务][难][Kafka][D]
+3. 下列说法错误的是（）。
+A. 生产者和消费者面向的都是一个 topic
+B. 生产者发送数据的对象是 leader
+C. 当集群中的某个节点发生故障时，Replica上的partition数据不会丢失
+D. partition是一个没有顺序的队列
+
+[4][单项选择题][大数据应用与服务][中][Kafka][D]
+4. 使用消息队列的好处不包括（）。
+A. 能够有效解耦
+B. 可恢复性增强
+C. 提供缓冲空间
+D. 能够同步通信
+
+[5][单项选择题][大数据应用与服务][中][Kafka][A]
+5. 当之前下线的分区重新上线时，要执行Leader选举，选举策略为（）。
+A. OfflinePartition Leader 选举
+B. ReassignPartition Leader 选举
+C. PreferredReplicaPartition Leader 选举
+D. ControlledShutdownPartition Leader 选举
+
+[6][单项选择题][大数据应用与服务][中][Kafka][D]
+6. 与传统消息系统相比，Kafka的突出特点不包括（）。
+A. 能够持久化日志
+B. 容错能力强，是一个分布式系统
+C. 支持实时的流式处理
+D. 提供在线消息同步和离线消息缓存的能力
+
+[7][单项选择题][大数据应用与服务][中][Kafka][A]
+7. 消费者出现活锁问题时应该（）。
+A. 增加max.poll.interval.ms相关参数
+B. 减少消费者数量
+C. 重启集群
+D. 提高poll频率
+
+[8][单项选择题][大数据应用与服务][易][Kafka][C]
+8. 在Kafka中，（）是ISR队列中最小的LEO。
+A. LEO
+B. ISR
+C. HW
+D. AR
+
+[9][单项选择题][大数据应用与服务][中][Kafka][C]
+9. 下面哪个命令行参数可以用来删除Kafka中的Topic？（）
+A. list
+B. create
+C. delete
+D. describe
+
+[10][单项选择题][大数据应用与服务][易][Kafka][A]
+10. Kafka服务器默认能接收的最大消息是多大?（）♂
+A. 1M
+B. 10M
+C. 100M
+D. 没有大小限制，因为支持大数据
+
+[11][单项选择题][大数据应用与服务][难][Kafka][D]
+11. Kafka的主题分区数量可以根据什么进行配置？（）
+A. 生产者数量
+B. 消费者数量
+C. 主题的重要性
+D. 集群的规模
+
+[12][单项选择题][大数据应用与服务][难][Kafka][D]
+12. Kafka的消息压缩算法可以选择的方式是（）。
+A. GZIP
+B. Snappy
+C. LZ4
+D. 所有以上
+
+[13][单项选择题][大数据应用与服务][易][Kafka][B]
+13. Kafka的消费者在处理消息时可以选择的模式是（）。
+A. 单线程模式
+B. 多线程模式
+C. 分布式模式
+D. 并行模式
+
+[14][单项选择题][大数据应用与服务][中][Kafka][A]
+14. Kafka的生产者在发送消息时可以选择的传递方式是（）。
+
+A. 同步传递
+B. 异步传递
+C. 并行传递
+D. 串行传递
+
+[15][单项选择题][大数据应用与服务][中][Kafka][C]
+15. Kafka的消息传递语义是（）。
+A. 最终一致性
+B. 强一致性
+C. 弱一致性
+D. 无一致性
+
+[16][单项选择题][大数据应用与服务][难][Kafka][A]
+16. Kafka的消息传递保证是（）。
+A. 至少一次
+B. ♂最多一次
+C. 正好一次
+D. 无保证
+
+[17][单项选择题][大数据应用与服务][易][Kafka][B]
+17. Kafka的消费者可以以什么方式进行消息偏移量的管理？（）
+A. 手动管理
+B. 自动管理
+C. 随机管理
+D. 循环管理
+
+[18][单项选择题][大数据应用与服务][中][Kafka][A]
+18. Kafka的消息消费可以使用哪种模式？（）
+A. 单播
+B. 组播
+C. 广播
+D. 串播
+
+[19][单项选择题][大数据应用与服务][中][Kafka][A]
+19. Kafka的消息是如何进行顺序写入的？（）
+A. 顺序写入到磁盘
+B. 顺序写入到内存
+C. 顺序写入到缓存
+D. 顺序写入到索引文件
+
+[20][单项选择题][大数据应用与服务][易][Kafka][A]
+20. Kafka的高可用性是通过什么机制实现的？（）
+A. 数据复制
+B. 数据压缩
+C. ♂数据分片
+D. 数据缓存
+
+[21][单项选择题][大数据应用与服务][难][Kafka][A]
+21. Kafka的消息保留策略可以根据什么进行配置？（）
+A. ♂时间
+B. 大小
+C. 主题
+D. 分区
+
+[22][单项选择题][大数据应用与服务][难][Kafka][D]
+22. Kafka的消息以什么形式进行存储？（）
+A. 表格
+B. ♂集合
+C. 文档
+D. 日志
+
+[23][单项选择题][大数据应用与服务][中][Kafka][B]
+23. Kafka使用的是什么类型的消息传递模式？（）
+A. 点对点
+B. 发布-订阅
+C. 请求-响应
+D. 广播
+
+[24][单项选择题][大数据应用与服务][中][Kafka][C]
+24. Kafka的核心是由哪个组件组成？（）
+A. Producer
+B. Consumer
+C. Broker
+D. ZooKeeper
+
+[25][单项选择题][大数据应用与服务][中][Kafka][C]
+25. Kafka最初是由哪家公司开发的？（）
+A. Google
+B. Facebook
+C. LinkedIn
+D. Microsoft
+
+[26][单项选择题][大数据应用与服务][易][Kafka][B]
+26. Kafka是一种（）。
+A. 数据库系统
+B. 分布式消息队列系统
+C. 缓存系统
+D. 文件系统
+
+[27][单项选择题][大数据应用与服务][难][Kafka][C]
+27. 设用压力测试测出机器写入速度是20M/s一台，峰值的业务数据的速度是100M/s，副本数为6，预估需要部署 Kafka机器数量为（）。
+A. 6.0
+B. 12.0
+C. 13.0
+D. 20.0
+
+[28][单项选择题][大数据应用与服务][中][Kafka][C]
+28. 下列关于leader和follower的说法正确的是（）。
+A. 一个topic的每个分区可以没有 leader
+B. 一个topic的每个分区可以没有follower
+C. 消费者消费数据的对象都是leader
+D. follower从leader中同步数据有一定延迟
+
+[29][单项选择题][大数据应用与服务][中][Kafka][C]
+29. 下列哪种情况不会触发到消费者分区的重新分配？
+A. 当有新的消费者加入消费者组
+B. 已有的消费者推出消费者组
+C. 处于消费者所在分区最近提交的offset位置
+D. 消费者所订阅的主题的分区发生变化
+
+[30][单项选择题][大数据应用与服务][易][Kafka][C]
+30. 在（）版本后，Kafka正式移除了对Zookeeper的依赖。
+A. Kafka 1.8
+B. Kafka 2.6
+C. Kafka 2.8
+D. Kafka 3.2
+
+[31][单项选择题][大数据应用与服务][易][Kafka][B]
+31. 下面那种情况不会触发♂ConsumerRebalance操作（）。
+A. 某个消费者崩溃
+B. 某个生产者崩溃
+C. 消费者消费的多个topic中某个topic被删除
+D. 新增消费者
+
+[32][单项选择题][大数据应用与服务][难][Kafka][C]
+32. （）参数不影响kafka重平衡？
+A. session.timeout.ms
+B. heartbeat.interval.ms
+C. message.max.bytes
+D. max.poll.interval.ms
+
+[33][单项选择题][大数据应用与服务][中][Spark][D]
+33. Spark采用RDD以后能够实现高效计算不是因为（）。
+A. 高效的容错性，通过血缘关系重新计算丢失分区
+B. 中间结果持久化到内存，数据在内存中的多个RDD操作之间进行传递，避免了不必要的读写磁盘开销
+C. 存放的数据可以是Java对象，避免了不必要的对象序列化和反序列化
+D. RDD采用了高效的“转换”和“动作”算子
+
+[34][单项选择题][大数据应用与服务][中][Spark][C]
+34. 以下关于Spark中的RDD的说法，错误的是（）。
+A. RDD就是一个分布式对象集合，本质上是一个只读的分区记录集合
+B. 每个RDD可分成多个分区，每个分区就是一个数据集片段
+C. RDD提供了一种高度共享内存模型，RDD既可以读，也可以直接修改
+D. RDD的不同分区可以被保存到集群中不同的节点上，从而可以在集群中的不同节点上进行并行计算
+
+[35][单项选择题][大数据应用与服务][中][Spark][D]
+35. 以下选项中说法正确的是（）。
+A. DAG是弹性分布式数据集的简称，是分布式内存的一个抽象概念，提供了一种高度受限的共享内存模型
+B. Application是运行在工作节点的一个进程，负责运行Task
+C. Job是运行在Executor上的工作单元
+D. Stage是Job的基本调度单位，一个Job会分为多组Task，每组Task被称为Stage
+
+[36][单项选择题][大数据应用与服务][中][Spark][C]
+36. 以下关于Spark与Hadoop对比，说法错误的是（）。
+A. Spark的计算模式也属于MapReduce，但不局限于Map和Reduce操作，还提供了多种数据集操作类型，编程模型比Hadoop MapReduce更灵活
+B. Spark提供了内存计算，可将中间结果放到内存中，对于迭代运算效率更高
+C. Spark磁盘IO开销较大，任务之间的衔接涉及IO开销
+D. Spark基于DAG的任务调度执行机制，要优于Hadoop MapReduce的迭代执行机制
+
+[37][单项选择题][大数据应用与服务][中][Spark][B]
+37. 以下关于Spark计算框架，说法错误的是（）。
+A. Spark支持内存计算
+B. Spark框架是使用Java编写的
+C. Spark提供了完整而强大的技术栈，包括SQL查询、流式计算、机器学习和图算法组件
+D. Spark可运行于独立的集群模式中，可运行于Hadoop中，也可运行于Amazon EC2等云环境中
+
+[38][单项选择题][大数据应用与服务][中][Spark][B]
+38. DataFrame和RDD最大的区别是（）。
+A. 科学统计支持
+B. 多schema
+C. 存储方式不一样
+D. 外部数据源支持
+
+[39][单项选择题][大数据应用与服务][中][Spark][A]
+39. Spark默认的存储级别是（）。
+A. MEMORY_ONLY
+B. MEMORY_ONLY_SER
+C. MEMORY_AND_DISK
+D. MEMORY_AND_DISK_SER
+
+[40][单项选择题][大数据应用与服务][中][Spark][C]
+40. 下列（）不是RDD的缓存方法。
+A. persist()
+B. Cache()
+C. Memory()
+D. 以上都不是
+
+[41][单项选择题][大数据应用与服务][中][Spark][C]
+41. 下面（）操作是宽依赖。
+A. map
+B. flatMap
+C. groupByKey
+D. union
+
+[42][单项选择题][大数据应用与服务][中][Spark][B]
+42. 下面（）操作是窄依赖。
+A. join
+B. filter
+C. group
+D. sort
+
+[43][单项选择题][大数据应用与服务][中][Spark][C]
+43. 下面（）不是RDD的特点。
+A. 可分区
+B. 可序列化
+C. 可修改
+D. 可持久化
+
+[44][单项选择题][大数据应用与服务][中][Spark][A]
+44. Stage的Task的数量由（）决定。
+A. Partition
+B. Job
+C. Stage
+D. TaskScheduler
+
+[45][单项选择题][大数据应用与服务][中][Spark][A]
+45. ClusterManager是（）。
+A. 资源的分配和管理
+B. 从节点
+C. 执行器
+D. 主节点
+
+[46][单项选择题][大数据应用与服务][中][Spark][C]
+46. Task运行在下面（）选项中Executor上的工作单元。
+A. Driver program
+B. spark master
+C. worker node
+D. Cluster manager
+
+[47][单项选择题][大数据应用与服务][中][Spark][D]
+47. （）不是Spark的四大组件。
+
+A. Spark Streaming
+B. Mllib
+C. Graph X
+D. Spark R
+
+[48][单项选择题][大数据应用与服务][中][Spark][C]
+48. 下面（）端口不是Spark自带服务的端口。
+A. 8080.0
+B. 4040.0
+C. 8090.0
+D. 18080.0
+
+[49][单项选择题][大数据应用与服务][中][Spark][D]
+49. 下列（）不可以作为SparkStreaming的输入数据流。
+A. Kafka
+B. Twitter
+C. TCP套接字
+D. Openstack
+
+[50][单项选择题][大数据应用与服务][中][Spark][C]
+50. 下列不是Spark的部署模式的是（）。
+A. 单机式
+B. 单机伪分布式
+C. 列分布式
+D. 完全分布式
+
+[51][单项选择题][大数据应用与服务][中][Spark][B]
+51. 将大数据平台数据导出到mysql可以使用（）工具。
+A. Hadoop
+B. Sqoop
+C. Hive
+D. Xshell
+
+[52][单项选择题][大数据应用与服务][中][Spark][D]
+52. 下面哪个命令是创建hive表（）。
+A. import-all-tables
+B. list-databases
+C. list-tables
+D. create-hive-table
+
+[53][单项选择题][大数据应用与服务][中][Spark][A]
+53. 下面哪个命令是导入到集群（）。
+A. import
+B. export
+C. codegen
+D. eval
+
+[54][单项选择题][大数据应用与服务][中][Spark][A]
+54. SparkJob默认的调度模式是（）。
+A. FIFO
+B. FAIR
+C. 无
+D. 运行时指定
+
+[55][单项选择题][大数据应用与服务][中][Spark][D]
+55. 下列方法中，不能创建RDD的方法是（）。
+A. makeRDD
+B. parallelize
+C. textFile
+D. testFile
+
+[56][单项选择题][大数据应用与服务][中][Spark][C]
+56. 下列选项中，（）不属于转换算子操作。
+A. filter(func)
+B. map(func)
+C. reduce(func)
+D. reduceByKey(func)
+
+[57][单项选择题][大数据应用与服务][中][Spark][B]
+57. 下列选项中，针对Spark运行的基本流程是错误是（）。
+A. Driver端提交任务，向Master申请资源
+B. Master与Worker进行TCP通信，使得Worker启动Executor
+C. Executor启动会主动连接Driver，通过Driver->  Master->WorkExecutor,从而得到Driver在哪
+D. Driver 会产生Task，提交给Executor中启动Task去做真正的计算
+
+[58][单项选择题][大数据应用与服务][中][Spark][B]
+58. 关于Dataset，下列说法错误的是（）。
+A. Dataset能从RDD中构建
+B. Dataset提供了特定域对象中的弱类型集合
+C. Dataset结合了RDD和DataFrame的优点
+D. Dataset可以通过SparkSession中的createDataset来创建
+
+[59][单项选择题][大数据应用与服务][中][Spark][C]
+59. Dataset最终在（）版本中被定义成Spark新特性。
+A. Spark1.6
+B. Spark1.8
+C. Spark2.0
+D. Spark2.2
+
+[60][单项选择题][大数据应用与服务][中][Spark][A]
+60. 关于SparkSQL,以下说法正确的是（）。
+A. HiveContext继承了SqlContext
+B. DataFrame其实就是RDD
+
+C. HiveContext只支持SQL语法解析器
+D. SparkSQL的前身是Hive
+
+[61][单项选择题][大数据应用与服务][中][Spark][D]
+61. SparkSQL中,model函数可以接收的参数有哪些（）。
+A. Override、Ignore
+B. Override、Ignore、Append
+C. Ignore、Append、ErrorIfExists
+D. Override、Ignore、Append、ErrorIfExists
+
+[62][单项选择题][大数据应用与服务][中][Spark][D]
+62. SparkSQL可以处理的数据源包括（）。
+A. Hive表
+B. Hive表、数据文件
+C. Hive表、数据文件、RDD
+D. Hive表、数据文件、RDD、外部数据库
+
+[63][单项选择题][大数据应用与服务][中][Spark][D]
+63. 将一个RDD转换为DataFrame的方法是（）。
+A. dataFrame()
+B. toDataFrame()
+C. DF()
+D. toDF()
+
+[64][单项选择题][大数据应用与服务][中][Spark][D]
+64. 关于DataFrame的优势，以下描述错误的是（）。
+A. DataFrame提升了Spark框架的执行效率
+B. DataFrame减少了数据读取时间
+C. DataFrame可以优化执行计划
+D. DataFrame可以完全替换RDD
+
+[65][单项选择题][大数据应用与服务][中][Spark][C]
+65. 关于DataFrame与RDD在结构上的区别，以下描述错误的是（）。
+A. DataFrame可以看作是分布式的Row对象的集合，在二维表数据集的每一列都带有名称和类型
+B. RDD是分布式的Java对象的集合
+C. RDD在转换数据形式时效率相对较高
+D. DataFrame提供了比RDD更丰富的算子
+
+[66][单项选择题][大数据应用与服务][中][Spark][A]
+66. 关于SparkSQL,以下描述错误的是（）。
+A. SparkSQL使用的数据抽象并非是DataFrame，而是RDD
+B. 在Spark的早期版本中,DataFrame被称为SchemaRDD
+C. DataFrame是一种以RDD为基础的分布式数据集
+D. DataFrame可以完成RDD的绝大多数功能
+
+[67][单项选择题][大数据应用与服务][中][Spark][D]
+67. 关于SparkStreaming的优点，不包括（）。
+
+A. 易用性
+B. 容错性
+C. 易整合性
+D. 低吞吐量
+
+[68][单项选择题][大数据应用与服务][中][Spark][D]
+68. 关于DStream窗口操作函数，以下说法错误的是（）。
+A. window()返回基于源DStream的窗口进行批计算后的一个新的Dstream
+B. countByWindow()返回基于滑动窗口的DStream中的元素数
+C. reduceByWindow()做聚合操作并返回一个新的Dstream
+D. 以上说法都不对
+
+[69][单项选择题][大数据应用与服务][中][Spark][C]
+69. SparkStreaming中对DStream的转换操作会转变成对（）的操作。
+A. sql
+B. dataset
+C. rdd
+D. dataframe
+
+[70][单项选择题][大数据应用与服务][中][Spark][C]
+70. DStream的输出操作，不包括（）。
+A. foreachRDD(func)
+B. print()
+C. flatMap(func)
+D. saveAsTextFiles(prefix)
+
+[71][单项选择题][大数据应用与服务][中][Spark][D]
+71. DStream的转换操作方法中，（）方法可以直接调用RDD上的操作方法。
+A. countByKey()
+B. updateStateByKey(func)
+C. cogroup(otherStream,[numTasks])
+D. transform(func)
+
+[72][单项选择题][大数据应用与服务][中][Spark][C]
+72. 以下关于RDD的宽依赖和窄依赖的说法错误的是（）。
+A. 窄依赖表现为子RDD的一个分区只依赖于某个（些）父RDD的一个分区
+B. 宽依赖则表现为子RDD的一个分区依赖于同一个父RDD的多个分区
+C. 宽依赖的RDD之间无Shuffle操作
+D. 窄依赖的RDD之间无Shuffle操作
+
+[73][单项选择题][大数据应用与服务][中][Sqoop][C]
+73. 当在Sqoop中使用--target-dir参数时，它指定了哪个目录的路径？（）
+A. 导出数据的目录
+B. 导入数据的目录
+C. HDFS的目标目录
+D. S3的目标目录
+
+[74][单项选择题][大数据应用与服务][中][Sqoop][C]
+74. 以下哪个是正确的sqoop导入数据的完整命令？（）
+A. sqoop import --connect jdbc:mysql://localhost:3306/userdb --username root --delete-target-dir --target-dir /MysqlToHDFS1 --table student
+B. sqoop import data --connect jdbc:mysql://localhost:3306/userdb --username root --delete-target-dir --target-dir /MysqlToHDFS1 --table student
+C. bin/sqoopimport --connect jdbc:mysql://localhost:3306/userdb --username root --delete-target-dir --target-dir /MysqlToHDFS1 --table student
+D. bin/sqoopimport data --connect jdbc:mysql://localhost:3306/userdb --username root --delete-target-dir --target-dir /MysqlToHDFS1 --table student
+
+[75][单项选择题][大数据应用与服务][中][Sqoop][A]
+75. 以下哪个参数在sqoop命令中用于指定要删除HDFS的目标目录？（）
+A. --delete-target-dir
+B. --target-dir
+C. --delete-dir
+D. --delete
+
+[76][单项选择题][大数据应用与服务][中][Sqoop][A]
+76. 当使用sqoop将数据从MySQL导入到HDFS时，以下哪个参数用于指定使用多个mapper？（）
+A. -m
+B. -f
+C. -t
+D. -c
+
+[77][单项选择题][大数据应用与服务][中][Sqoop][A]
+77. 在Sqoop中，哪个参数用于指定要导入的目标表？（）
+A. –table
+B. –target-dir
+C. –outdir
+D. –where
+
+[78][单项选择题][大数据应用与服务][中][Sqoop][D]
+78. 以下哪个选项不是Sqoop的导入模式？（）
+A. 纯文本导入
+B. 二进制导入
+C. Avro导入
+D. JSON导入
+
+[79][单项选择题][大数据应用与服务][中][Sqoop][A]
+79. Sqoop是一个用于在Hadoop和关系型数据库之间进行大规模数据迁移的工具，它属于哪个Apache项目的一部分
+？（）
+A. Hadoop
+B. Hive
+C. Apache Commons
+D. None of the above
+
+[80][单项选择题][大数据应用与服务][中][Sqoop][C]
+80. 下列语句中,描述错误的是（）。
+A. 可以通过 CLI 方式、Java Api 方式调用 Sqoop
+B. Sqoop 底层会将 Sqoop 命令转换为 MapReduce 任务,并通过 Sqoop 连接器进行数据的导入导出操作
+C. Sqoop 是独立的数据迁移工具,可以在任何系统上执行
+D. 如果在 Hadoop 分布式集群环境下,连接 MySQL 服务器参数不能是“ localhost” 或“127. 0. 0. 1”
+
+[81][单项选择题][大数据应用与服务][中][Sqoop][C]
+81. sqoop的组件功能是（）。
+A. sqoop只能实现关系型数据库向非关系型数据传输数据
+B. sqoop是关系型数据库
+C. sqoop实现在关系型数据库和非关系型数据库之间时行数据传输
+D. sqoop是非关系型数据库
+
+[82][单项选择题][大数据应用与服务][中][Sqoop][B]
+82. sqoop安装完成后,查看sqoop版本的命令是（）。
+A. Sqoop -version
+B. Sqoop version
+C. Sqoop -v
+D. Sqoop v
+
+[83][单项选择题][大数据应用与服务][中][Sqoop][C]
+83. 在导入开始之前,Sqoop检索出表中所有的列以及列的SQL数据类型,这些SQL类型被映射什么类型（）。
+A. C
+B. C ++
+C. Java
+D. Python
+
+[84][单项选择题][大数据应用与服务][中][Sqoop][C]
+84. Sqoop将导入或导出命令翻译成什么程序来实现导入导出（）。
+A. Spark
+B. Storm
+C. MapReduce
+D. Tez
+
+[85][单项选择题][大数据应用与服务][中][Sqoop][A]
+85. 下列描述中，哪项不属于Sqoop的缺点（）。
+A. 无法控制任务的并发度
+B. 格式紧耦合
+C. 安全机制不够完善
+D. connector 必须符合 JDBC 模型
+
+[86][单项选择题][大数据应用与服务][中][Sqoop][D]
+86. Sqoop是Hadoop和关系数据库服务器之间传送数据的工具，下列哪种数据库是不支持使用Sqoop直接进行数据传送（）。
+A. Postgres
+
+B. Oracle
+C. MySQL
+D. Redis
+
+[87][单项选择题][大数据应用与服务][中][Sqoop][D]
+87. 测试Sqoop是否能够正常连接MySQL数据库命令是（）。
+A. sqoop list-database --connect jdbc:mysql://127.0.0.1:3306/ --username root –P
+B. sqoop list-databases --connection jdbc:mysql://127.0.0.1:3306/ --username root –P
+C. sqoop list-databases --connect jdbc:mysql://127.0.0.1:3306/ --username root –L
+D. sqoop list-databases --connect jdbc:mysql://127.0.0.1:3306/ --username root –P
+
+[88][单项选择题][大数据应用与服务][中][Sqoop][A]
+88. Sqoop的作用是（）。
+A. 用于传统关系数据库和Hadoop之间传输数据
+B. 提供对日志数据进行简单处理的能力
+C. 是Hadoop体系中数据存储管理的基础
+D. 是一个建立在HDFS之上，面向列的针对结构化和半结构化数据和动态数据库
+
+[89][单项选择题][大数据应用与服务][中][Sqoop][A]
+89. 在ZooKeeper中，在配置文件zoo.cfg中，请问initLimit表示的含义是（）。
+A. Leader-Follower初始通信时限
+B. Leader-Follower同步通信时限
+C. Client-Server通信心跳时间
+D. Client-Server初始通信时限
+
+[90][单项选择题][大数据应用与服务][中][Sqoop][D]
+90. 在ZooKeeper中，ACL（访问控制列表）可以设置为（）。
+A. CREATOR_ALL_ACL
+B. OPEN_ACL_UNSAFE
+C. AUTH_IDS
+D. 所有选项都正确
+
+[91][单项选择题][大数据应用与服务][中][Sqoop][A]
+91. 在ZooKeeper中，（）角色负责协调其他节点的工作。
+A. 领导者（Leader）
+B. 跟随者（Follower）
+C. 观察者（Observer）
+D. 所有角色均可
+
+[92][单项选择题][大数据应用与服务][中][Sqoop][A]
+92. 在ZooKeeper中，ZAB协议是（）。
+A. 用于节点间的数据同步和一致性保证的协议
+B. 用于节点间的消息传递和通信的协议
+C. 用于节点间的负载均衡和路由选择的协议
+D. 用于节点间的权限控制和访问管理的协议
+
+[93][单项选择题][大数据应用与服务][中][Sqoop][D]
+93. ZooKeeper中的节点可以设置（）类型的触发器。
+A. 数据变更触发器
+B. 子节点变更触发器
+C. 连接状态触发器
+D. 所有类型的触发器
+
+[94][单项选择题][大数据应用与服务][中][Sqoop][A]
+94. 在ZooKeeper中，每个节点都有一个唯一的标识符，这个标识符是（）。
+A. ZNode
+B. Ephemeral Node
+C. Persistent Node
+D. ZooNode
+
+[95][单项选择题][大数据应用与服务][中][Sqoop][A]
+95. ZooKeeper中的默认端口号是（）。
+A. 2181.0
+B. 8080.0
+C. 3306.0
+D. 5432.0
+
+[96][单项选择题][大数据应用与服务][中][Sqoop][B]
+96. ZooKeeper中的数据模型是基于（）。
+A. 关系模型
+B. 键值对模型
+C. 图模型
+D. 文档模型
+
+[97][单项选择题][大数据应用与服务][中][Sqoop][C]
+97. ZooKeeper使用的是（）文件系统。
+A. Hadoop Distributed File System (HDFS)
+B. Network File System (NFS)
+C. ZooKeeper File System (ZFS)
+D. Extensible Storage Engine (ESE)
+
+[98][单项选择题][大数据应用与服务][中][Sqoop][B]
+98. 当在Sqoop中使用--append参数时，它会将数据添加到目标表的哪个位置？（）
+A. 文件的开头
+B. 文件的末尾
+C. 新文件中
+D. 随机位置
+
+[99][单项选择题][大数据应用与服务][中][Sqoop][A]
+99. Sqoop中哪个参数用于指定要使用的分隔符，以便在导入数据时正确处理字段？（）
+A. –field-separator
+B. –fs
+C. –delimiter
+
+D. –split-by
+
+[100][单项选择题][大数据应用与服务][中][Sqoop][A]
+100. 在Sqoop中，使用哪个命令可以列出可用的数据库连接？（）
+A. sqoop list-databases
+B. sqoop help
+C. sqoop connections
+D. sqoop server
+
+[101][单项选择题][大数据应用与服务][中][Sqoop][D]
+101. 以下哪个是正确的sqoop命令，用于将数据从MySQL导入到HDFS？（）
+A. bin/sqoopimport --connect jdbc:mysql://192.168.10.10:3306/userdb --username root --delete-target-dir --target-dir /MysqlToHDFS1 --table student
+B. bin/sqoopimport --connect jdbc:mysql://localhost:3306/userdb --username root --delete-target-dir --target-dir /MysqlToHDFS1 --table student
+C. bin/sqoopimport --connect jdbc:mysql://localhost:3306/userdb --username root --delete-target-dir --target-dir /MysqlToHDFS1 --table student --m1 1
+D. bin/sqoopimport --connect jdbc:mysql://localhost:3306/userdb --username root --delete-target-dir --target-dir /MysqlToHDFS1 --table student --m1 1.3
+
+[102][单项选择题][大数据应用与服务][中][Hadoop][C]
+102. 下列哪个RDD操作会产生Shuffle（）。
+A. mapPartitions()
+B. coalesce()
+C. repartition()
+D. localCheckpoint()
+
+[103][单项选择题][大数据应用与服务][中][Hadoop][B]
+103. Hadoop安装在一台计算机上，需修改相应的配置文件，用一台计算机模拟多台主机的集群是（）模式。
+A. 全分布模式
+B. 伪分布模式
+C. 单机模式
+D. 全分布HA模式
+
+[104][单项选择题][大数据应用与服务][中][Hadoop][A]
+104. HBase依赖（）技术框架提供消息通信机制。
+A. Zookeeper
+B. Chubby
+C. RPC
+D. Socket
+
+[105][单项选择题][大数据应用与服务][中][Hadoop][D]
+105. 以下关于Hive操作描述不正确的是（）。
+A. Hive 是一个建立在hadoop文件系统上的数据仓库架构，可以用其对HDFS上
+B. Hive依赖于MapReduce 处理数据
+C. Hive的加载数据时候，可以用local进行修饰，表示从某个本地目录下加载数据
+D. Hive一般可以用于实时的查询分析
+
+[106][单项选择题][大数据应用与服务][中][Hadoop][A]
+106. 在Hadoop生态组件中，哪个产品可用于复杂的批量数据处理。（）
+A. MapReduce、Hive
+B. Impala
+C. Storm
+D. Mahout
+
+[107][单项选择题][大数据应用与服务][中][Hadoop][D]
+107. Hive中以下操作不正确的是（）。
+A. load data inpath into table name
+B. insert into table name
+C. insert overwrite table name
+D. upddate table name
+
+[108][单项选择题][大数据应用与服务][中][Hadoop][C]
+108. 以下对hive中表数据操作描述正确的是（）。
+A. hive可以修改行值
+B. hive可以修改列值
+C. hive不可以修改特定行值、列值
+D. 以上说法都不对
+
+[109][单项选择题][大数据应用与服务][中][Hadoop][C]
+109. Hive是以（）技术为基础的数据仓库。
+A. HDFS
+B. MAPREDUCE
+C. HADOOP
+D. HBASE
+
+[110][单项选择题][大数据应用与服务][中][Hadoop][D]
+110. 关于MapReduce优点，下列说法不正确的是（）。
+A. 高容错性
+B. 适合PB级以上海量数据的离线处理
+C. 良好的扩展性
+D. 适合做实时计算
+
+[111][单项选择题][大数据应用与服务][中][Hadoop][D]
+111. Hadoop组件在企业应用中，能用于大数据集实时查询的产品有（）。
+A. Hive
+B. Pig
+C. Mahout
+D. Hbase
+
+[112][单项选择题][大数据应用与服务][中][Hadoop][D]
+112. HadoopMapReduce支持多种语言编程，下列说法不正确的是（）。
+A. 可以用JAVA语言编写MapReduce应用程序
+B. 可以用C/C++语言编写MapReduce应用程序
+
+C. 可以用Python语言编写MapReduce应用程序
+D. 可以用javascript语言编写MapReduce应用程序
+
+[113][单项选择题][大数据应用与服务][中][Hadoop][D]
+113. 关于MapReduce的说法正确的是（）。
+A. MapReduce1.0用YARN框架来进行资源调度的
+B. MapReduce是基于内存计算的框架
+C. MapReduce是分布式文件存储系统
+D. MapReduce1.0既是一个计算框架又是一个资源调度框架
+
+[114][单项选择题][大数据应用与服务][中][Hadoop][C]
+114. Hadoop集群中存在的主要性能瓶颈是（）。
+A. CPU
+B. 网络
+C. 磁盘 IO
+D. 内存
+
+[115][单项选择题][大数据应用与服务][中][Hadoop][B]
+115. 配置Hadoop文件参数时，配置项“dfs.replication”应该配置在哪个文件？（）
+A. core-site.xml
+B. hdfs-site.xml
+C. mapred-site.xml
+D. yarn-site.xml
+
+[116][单项选择题][大数据应用与服务][中][Hadoop][B]
+116. 关于SecondaryNameNode哪项是正确的？（）
+A. 它是 NameNode 的热备
+B. 它的目的是帮助 NameNode 合并编辑日志，减少 NameNode 启动时间
+C. 它对内存没有要求
+D. SecondaryNameNode 应与 NameNode 部署到一个节点
+
+[117][单项选择题][大数据应用与服务][中][Hadoop][C]
+117. Linux下启动HDFS的命令是（）。
+A. Hdfs
+B. start dfs
+C. start-dfs.sh
+D. start-dfs.cmd
+
+[118][单项选择题][大数据应用与服务][中][Hadoop][A]
+118. 下面哪个程序负责HDFS数据存储（）。
+A. Datanode
+B. NameNode
+C. Jobtracker
+D. secondaryNameNode
+
+[119][单项选择题][大数据应用与服务][中][Hadoop][A]
+119. namenode在（）模式下hdfs文件系统无法修改和写入文件。
+
+A. 安全模式
+B. 维护模式
+C. 同步模式
+D. 待机模式
+
+[120][单项选择题][大数据应用与服务][中][Hadoop][A]
+120. 在linux系统中，提交hadoop程序的命令是（）。
+A. hadoop jar
+B. hadoop-submit
+C. hadoop -jar
+D. hadoop fs
+
+[121][单项选择题][大数据应用与服务][中][Hadoop][B]
+121. 下列哪个数据类型不是hadoop的数据类型（）。
+A. Text
+B. String
+C. IntWritable
+D. NullWritable
+
+[122][单项选择题][大数据应用与服务][中][Hadoop][C]
+122. 下列关于MapReduce说法不正确的是（）。
+A. MapReduce是一种计算框架
+B. MapReduce来源于google的学术论文
+C. MapReduce程序只能用java语言编写
+D. MapReduce隐藏了并行计算的细节，方便使用
+
+[123][单项选择题][大数据应用与服务][中][Hadoop][C]
+123. yarn状态的查询url为（）。
+A. http://yarn:8088
+B. http://yarn:50070
+C. http://master:8088
+D. http://master:50070
+
+[124][单项选择题][大数据应用与服务][中][Hadoop][A]
+124. 查看HDFS的报告命令是（）。
+A. bin/hdfs dfsadmin -report
+B. bin/hdfs -report
+C. bin/hdfs deadmin -report
+D. bin/hdfs dfs -report
+
+[125][单项选择题][大数据应用与服务][中][Hadoop][B]
+125. MySQL数据库驱动文件放置于hive哪个目录下（）。
+A. jar
+B. lib
+C. bin
+D. sbin
+
+[126][单项选择题][大数据应用与服务][中][Hadoop][A]
+126. 在HDFS文件操作中，上传文件的命令是（）。
+A. put
+B. input
+C. get
+D. up
+
+[127][单项选择题][大数据应用与服务][中][Hadoop][C]
+127. 在HDFS分布式文件系统中，一般采用冗余存储，冗余因子通常设置为（）。
+A. 1.0
+B. 2.0
+C. 3.0
+D. 4.0
+
+[128][单项选择题][大数据应用与服务][中][Hadoop][D]
+128. 以下（）文件中主要用来配置ResourceManager，NodeManager的通信端口，web监控端口等。
+A. core-site.xml
+B. mapred-site.xml
+C. hdfs-site.xml
+D. yarn-site.xml
+
+[129][单项选择题][大数据应用与服务][中][Hadoop][C]
+129. 以下选项哪个是MapReduce正确的运行模型（）。
+A. Reduce-Map-Shuffle
+B. Shuffle-Map-Reduce
+C. Map-Shuffle-Reduce
+D. Map-Reduce-Shuffle
+
+[130][单项选择题][大数据应用与服务][中][Hadoop][B]
+130. 在配置好Hadoop集群之后，通过浏览器登录查看HDFS状态，以下是查看的URL（）。
+A. http://master:8089
+B. http://192.168.1.6:50070
+C. http://master:16010
+D. http://master:9999
+
+[131][单项选择题][大数据应用与服务][中][Hadoop][D]
+131. 以下选项哪个是HDFS的名称节点（）。
+A. DataNode
+B. SecondaryNode
+C. Node
+D. NameNode
+
+[132][单项选择题][大数据应用与服务][中][Hadoop][C]
+132. Hive适合（）环境。
+A. Hive适合用于联机(online)事务处理
+B. 提供实时查询功能
+
+C. 适合应用在大量不可变数据的批处理作业
+D. Hive适合关系型数据环境
+
+[133][单项选择题][大数据应用与服务][中][Hadoop][D]
+133. 以下哪个文件是能够修改HDFS的副本保存数量参数（）。
+A. 修改mapred-site.xml配置文件
+B. 修改core-site.xml配置文件
+C. 修改yarn-site.xml配置文件
+D. 修改hdfs-site.xml配置文件
+
+[134][单项选择题][大数据应用与服务][中][Hadoop][A]
+134. 在hadoop配置中core-site.xml的配置是（）参数。
+A. 集群全局参数
+B. HDFS参数
+C. Mapreduce参数
+D. 集群资源管理系统参数
+
+[135][单项选择题][大数据应用与服务][中][Hadoop][B]
+135. hadoop2.0与hadoop1.0区别（）。
+A. 增加MapReduce2
+B. 增加YARN
+C. 增加HDFS2
+D. 增加容错机制
+
+[136][单项选择题][大数据应用与服务][中][Hadoop][D]
+136. ZooKeeper的特点不包括（）。
+A. 顺序一致性
+B. 原子性
+C. 可靠性
+D. 复合系统映像
+
+[137][单项选择题][大数据应用与服务][中][Hadoop][A]
+137. HMaster的主要作用是（）。
+A. 用于启动任务管理多个HRegionServer
+B. 负责响应用户I/O请求，向HDFS文件系统读写数据
+C. 负责协调集群中的分布式组件
+D. 最终保存HBase数据行的文件
+
+[138][单项选择题][大数据应用与服务][中][Hadoop][C]
+138. 典型的NoSQL数据库是（）。
+A. Hive
+B. MySQL
+C. Hbase
+D. Oracle
+
+[139][单项选择题][大数据应用与服务][中][Hadoop][B]
+139. Hive默认的元存储是保存在内嵌的（）数据库中。
+
+A. MySQL
+B. Derby
+C. Oracle
+D. SqlServer
+
+[140][单项选择题][大数据应用与服务][中][Hadoop][A]
+140. Spark SQL中，读取CSV文件并指定表头的参数是（）。
+A. header=true
+B. schema=true
+C. sep=,
+D. inferSchema=true
+
+[141][单项选择题][大数据应用与服务][中][Hadoop][A]
+141. Spark Streaming中，updateStateByKey的作用是（）。
+A. 维护跨批次的键值状态
+B. 按窗口聚合数据
+C. 转换DStream类型
+D. 过滤DStream数据
+
+[142][单项选择题][大数据应用与服务][中][Hadoop][C]
+142. 下列哪个不是Spark的核心依赖（）。
+A. Spark Core
+B. Spark SQL
+C. Spark Flume
+D. Spark Streaming
+
+[143][单项选择题][大数据应用与服务][中][Hadoop][C]
+143. Spark 中，Driver的主要作用不包括（）。
+A. 解析作业
+B. 调度任务
+C. 执行Task
+D. 管理作业状态
+
+[144][单项选择题][大数据应用与服务][中][Hadoop][A]
+144. Spark DataFrame中，用于筛选数据的方法是（）。
+A. filter()
+B. groupBy()
+C. orderBy()
+D. join()
+
+[145][单项选择题][大数据应用与服务][中][Hadoop][C]
+145. Spark中，spark.sql.shuffle.partitions的默认值是（）。
+A. 10.0
+B. 20.0
+C. 200.0
+D. 500.0
+
+[146][单项选择题][大数据应用与服务][中][Hadoop][A]
+146. 下列哪个算子可以将两个RDD按键进行连接（）。
+A. join()
+B. union()
+C. intersection()
+D. subtract()
+
+[147][单项选择题][大数据应用与服务][中][Hadoop][A]
+147. Spark ML中，Pipeline的fit方法的作用是（）。
+A. 训练模型
+B. 测试模型
+C. 保存模型
+D. 加载模型
+
+[148][单项选择题][大数据应用与服务][中][Hadoop][B]
+148. Hadoop中，YARN的ResourceManager的默认端口是（）。
+A. 50070.0
+B. 8088.0
+C. 18080.0
+D. 9000.0
+
+[149][单项选择题][大数据应用与服务][中][Hadoop][C]
+149. HDFS中，dfs.block.size的默认值在Hadoop3.x中是（）。
+A. 64MB
+B. 128MB
+C. 256MB
+D. 512MB
+
+[150][单项选择题][大数据应用与服务][中][Hadoop][C]
+150. 下列哪个不是HDFS的shell命令（）。
+A. hdfs dfs -ls
+B. hdfs dfs -put
+C. hdfs mapreduce -run
+D. hdfs dfs -get
+
+[151][单项选择题][大数据应用与服务][中][Hadoop][C]
+151. HBase中，用于唯一标识一行数据的是（）。
+A. 列族
+B. 列
+C. 行键
+D. 时间戳
+
+[152][单项选择题][大数据应用与服务][中][Hadoop][A]
+152. HDFS中，SecondaryNameNode的默认端口是（）。
+A. 50090.0
+B. 50070.0
+
+C. 8088.0
+D. 9000.0
+
+[153][单项选择题][大数据应用与服务][中][Hadoop][A]
+153. Hadoop中，hadoop fs -du命令的作用是（）。
+A. 查看文件大小
+B. 删除文件
+C. 复制文件
+D. 移动文件
+
+[154][单项选择题][大数据应用与服务][中][Hadoop][B]
+154. HBase的表结构中，列族的特点是（）。
+A. 可动态增加
+B. 创建表时指定且不可随意修改
+C. 与列一一对应
+D. 存储无格式数据
+
+[155][单项选择题][大数据应用与服务][中][Hadoop][B]
+155. MapReduce中，Reduce任务的输入是（）。
+A. <key,value>
+B. <key,Iterable<value>>
+C. 单个value
+D. 键值对集合
+
+[156][单项选择题][大数据应用与服务][中][Hadoop][B]
+156. HDFS中，数据节点的心跳间隔默认是（）。
+A. 3秒
+B. 10秒
+C. 30秒
+D. 60秒
+
+[157][单项选择题][大数据应用与服务][中][Hadoop][C]
+157. 下列哪个不是Hadoop的发行版（）。
+A. CDH
+B. HDP
+C. Spark Standalone
+D. Apache Hadoop
+
+[158][单项选择题][大数据应用与服务][中][Hadoop][A]
+158. MapReduce中，Combiner 的作用是（）。
+A. 本地聚合Map输出数据
+B. 连接Map和Reduce数据
+C. 排序Reduce输入数据
+D. 输出最终结果
+
+[159][单项选择题][大数据应用与服务][中][Hadoop][C]
+159. HBase中，RegionServer的主要作用不包括（）。
+
+A. 管理Region
+B. 处理客户端读写请求
+C. 管理元数据
+D. 与HDFS交互存储数据
+
+[160][单项选择题][大数据应用与服务][中][Hadoop][C]
+160. Hadoop中，dfs.replication的默认值是（）。
+A. 1.0
+B. 2.0
+C. 3.0
+D. 4.0
+
+[161][单项选择题][大数据应用与服务][中][Hadoop][B]
+161. Flink中，DataStream API的核心抽象是（）。
+A. RDD
+B. DataStream
+C. DataFrame
+D. Dataset
+
+[162][单项选择题][大数据应用与服务][中][Hadoop][B]
+162. Flink的 Checkpoint的触发方式默认是（）。
+A. 手动触发
+B. 周期性自动触发
+C. 事件触发
+D. 任务触发
+
+[163][单项选择题][大数据应用与服务][中][Hadoop][D]
+163. 下列哪个不是Flink的状态类型（）。
+A. Keyed State
+B. Operator State
+C. Broadcast State
+D. Global State
+
+[164][单项选择题][大数据应用与服务][中][Hadoop][A]
+164. Flink的JobManager的默认端口是（）。
+A. 8081.0
+B. 8088.0
+C. 50070.0
+D. 2181.0
+
+[165][单项选择题][大数据应用与服务][中][Hadoop][A]
+165. Flink中，env.setParallelism()用于设置（）。
+A. 作业默认并行度
+B. TaskManager数量
+C. Slot数量
+D. 任务数
+
+[166][单项选择题][大数据应用与服务][中][Hadoop][B]
+166. 下列哪个是Flink的流处理时间语义（）。
+A. 插入时间
+B. 事件时间
+C. 输出时间
+D. 存储时间
+
+[167][单项选择题][大数据应用与服务][中][Hadoop][A]
+167. Flink的Table API中，用于创建表的语句是（）。
+A. CREATE TABLE
+B. SELECT * FROM
+C. INSERT INTO
+D. DROP TABLE
+
+[168][单项选择题][大数据应用与服务][中][Hadoop][D]
+168. 下列哪个不是Flink的状态后端（）。
+A. MemoryStateBackend
+B. FsStateBackend
+C. RocksDBStateBackend
+D. HDFSStateBackend
+
+[169][单项选择题][大数据应用与服务][中][Hadoop][A]
+169. Flink中，WatermarkStrategy的作用是（）。
+A. 生成水位线处理乱序事件
+B. 设置并行度
+C. 触发Checkpoint
+D. 转换数据类型
+
+[170][单项选择题][大数据应用与服务][中][Hadoop][B]
+170. Kafka中，生产者配置acks=1表示的确认机制是（）。
+A. 无需任何副本确认
+B. 仅leader副本写入成功即确认
+C. 所有ISR副本写入成功才确认
+D. 所有副本写入成功才确认
+
+[171][单项选择题][大数据应用与服务][中][Hadoop][C]
+171. 下列哪个参数用于设置Kafka消费者一次拉取的消息最大数量（）。
+A. fetch.min.bytes
+B. fetch.max.bytes
+C. max.poll.records
+D. poll.interval.ms
+
+[172][单项选择题][大数据应用与服务][中][Hadoop][A]
+172. Kafka的ISR队列中，当follower节点的同步延迟超过（）参数值时，会被移出ISRA。
+A. replica.lag.time.max.ms
+B. replica.lag.messages
+
+C. log.retention.ms
+D. segment.bytes
+
+[173][单项选择题][大数据应用与服务][中][Hadoop][B]
+173. 以下不属于Kafka连接器（Connector）作用的是（）。
+A. 实现与外部系统的批量数据同步
+B. 自动创建和管理主题
+C. 实现数据的增量导入导出
+D. 替代生产者和消费者直接操作数据
+
+[174][单项选择题][大数据应用与服务][中][Hadoop][A]
+174. Kafka中，用于记录消费者组消费偏移量的内部主题是（）。
+A.   consumer_offsets
+B.   topic_metadata
+C.   schema_registry
+D.   rebalance_state
+
+[175][单项选择题][大数据应用与服务][中][Hadoop][A]
+175. 生产者配置retries的作用是（）。
+A. 设置消息重发次数
+B. 设置连接重试次数
+C. 设置拉取重试次数
+D. 设置心跳重试次数
+
+[176][单项选择题][大数据应用与服务][中][Hadoop][A]
+176. Kafka的broker端配置listeners的作用是（）。
+A. 设置broker监听的网络地址和端口
+B. 设置broker的名称
+C. 设置broker的存储路径
+D. 设置broker的副本数
+
+[177][单项选择题][大数据应用与服务][中][Hadoop][B]
+177. 下列哪种情况不会导致Kafka的重平衡（）。
+A. 消费者组内消费者数量变化
+B. 主题分区数减少
+C. 消费者心跳超时
+D. 主题被删除
+
+[178][单项选择题][大数据应用与服务][中][Hadoop][C]
+178. Kafka中，log.cleanup.policy配置为compact表示的日志清理策略是（）。
+A. 按时间清理
+B. 按大小清理
+C. 日志压缩
+D. 不清理
+
+[179][单项选择题][大数据应用与服务][中][Hadoop][B]
+179. 消费者配置auto.offset.reset=latest表示当偏移量无效时，会从（）开始消费。
+
+A. 最早的消息
+B. 最新的消息
+C. 指定偏移量
+D. 中间位置
+
+[180][单项选择题][大数据应用与服务][中][Hadoop][C]
+180. 下列哪个不是Kafka的网络通信协议（）。
+A. TCP
+B. SSL
+C. UDP
+D. SASL_SSL
+
+[181][单项选择题][大数据应用与服务][中][Hadoop][A]
+181. Kafka中，broker的broker.id的作用是（）。
+A. 唯一标识集群中的broker节点
+B. 设置broker的优先级
+C. 设置 broker 的存储容量
+D. 设置broker的并发数
+
+[182][单项选择题][大数据应用与服务][中][Hadoop][B]
+182. 生产者发送消息时，partitioner.class参数用于指定（）。
+A. 消息序列化器
+B. 消息分区器
+C. 消息压缩器
+D. 消息确认器
+
+[183][单项选择题][大数据应用与服务][中][Hadoop][A]
+183. 下列哪个参数用于设置Kafka日志片段的滚动时间（）。
+A. log.roll.ms
+B. log.retention.ms
+C. segment.index.bytes
+D. log.segment.bytes
+
+[184][单项选择题][大数据应用与服务][中][Hadoop][A]
+184. Kafka中，副本同步的基本单位是（）。
+A. 消息
+B. 段
+C. 分区
+D. 主题
+
+[185][单项选择题][大数据应用与服务][中][Hadoop][A]
+185. Spark中，下列哪个算子是行动算子且能返回RDD中所有元素（）。
+A. collect()
+B. map()
+C. filter()
+D. distinct()
+
+[186][单项选择题][大数据应用与服务][中][Hadoop][A]
+186. Spark Streaming中，批处理间隔的设置单位是（）。
+A. 毫秒
+B. 秒
+C. 分钟
+D. 小时
+
+[187][单项选择题][大数据应用与服务][中][Hadoop][D]
+187. Spark SQL中，将DataFrame注册为临时视图的命令是（）。
+A. createTempView()
+B. saveAsTable()
+C. registerTempTable()
+D. createOrReplaceTempView()
+
+[188][单项选择题][大数据应用与服务][中][Hadoop][A]
+188. Spark MLlib中，用于实现线性回归的算法类是（）。
+A. LinearRegression
+B. LogisticRegression
+C. DecisionTreeRegressor
+D. RandomForestRegressor
+
+[189][单项选择题][大数据应用与服务][易][Flink][D]
+189. Flink的主要特点是（）。
+A. 高吞吐量
+B. 低延迟
+C. Exactly-once处理语义
+D. 以上都是
+
+[190][单项选择题][大数据应用与服务][易][Flink][A]
+190. Flink的集群部署通常需要（）作为资源管理器。
+A. YARN
+B. Apache ZooKeeper
+C. Apache Kafka
+D. Hadoop HDFS
+
+[191][单项选择题][大数据应用与服务][易][Flink][C]
+191. Flink的安装过程中，通常需要设置（）来指定Flink的根目录。
+A. JAVA_HOME
+B. PATH
+C. FLINK_HOME
+D. FLINK_PATH
+
+[192][单项选择题][大数据应用与服务][难][Flink][B]
+192. Flink中的任务并行度（TaskParallelism）是指（）。
+A. 任务执行的速度
+B. 同一任务的多个实例并行执行
+
+C. 不同任务之间的并行执行
+D. 任务的执行顺序
+
+[193][单项选择题][大数据应用与服务][难][Flink][A]
+193. Flink中的Checkpoints（检查点）主要用于（）。
+A. 实现Exactly-once语义
+B. 控制并行度
+C. 执行作业
+D. 压缩数据
+
+[194][单项选择题][大数据应用与服务][易][Flink][A]
+194. Flink最常用的编程语言是（）。
+A. Java
+B. Python
+C. Scala
+D. C++
+
+[195][单项选择题][大数据应用与服务][难][Flink][A]
+195. Flink的时间语义（TimeSemantics）中的事件时间（EventTime）和处理时间（ProcessingTime）的区别是（）。
+A. 事件时间是事件发生的时间，处理时间是事件进入Flink的时间
+B. 事件时间是事件进入Flink的时间，处理时间是事件发生的时间
+C. 事件时间和处理时间是相同的
+D. 事件时间和处理时间没有明确的定义
+
+[196][单项选择题][大数据应用与服务][难][Flink][A]
+196. Flink的本地模式（LocalMode）和集群模式（ClusterMode）之间的主要区别是（）。
+A. 部署方式
+B. 编程语言
+C. 安全性设置
+D. 并行度设置
+
+[197][单项选择题][大数据应用与服务][难][Flink][D]
+197. Flink的日志管理通常包括（）这几个方面。
+A. 日志存储和检索
+B. 日志清理和压缩
+C. 日志分析和报警
+D. 以上都是
+
+[198][单项选择题][大数据应用与服务][难][Flink][C]
+198. Flink的作业调度（JobScheduling）通常由（）负责。
+A. ResourceManager
+B. TaskManager
+C. JobManager
+D. ZooKeeper
+
+[199][单项选择题][大数据应用与服务][难][Flink][A]
+199. Flink的安全性设置通常包括（），以确保只有授权用户能够访问Flink集群。
+
+A. 访问控制和身份验证
+B. 作业调度和任务管理
+C. 数据加密和网络安全
+D. 日志管理和监控
+
+[200][单项选择题][大数据应用与服务][难][Flink][C]
+200. Flink的安装配置中，通过（）来指定外部依赖库的路径。
+A. 在Flink集群中心目录中添加依赖库
+B. 在Flink作业中指定依赖库路径
+C. 在Flink配置文件中设置lib.paths属性
+D. 在Flink的CLASSPATH环境变量中添加路径
+
+[201][单项选择题][大数据应用与服务][中][Flink][D]
+201. 在Flink的配置文件中，（）通常用来指定Flink任务并行度。
+A. parallelism.default
+B. task.parallelism
+C. parallelism.default-task
+D. task.default-parallelism
+
+[202][单项选择题][大数据应用与服务][中][Flink][A]
+202. Flink的作业提交通常需要（）来管理作业的执行。
+A. JobManager
+B. TaskManager
+C. ResourceManager
+D. NameNode
+
+[203][单项选择题][大数据应用与服务][中][Flink][D]
+203. Flink的高可用性（HighAvailability）设置通常需要配置的组件是（）。
+A. JobManager和TaskManager
+B. ResourceManager和NodeManager
+C. NameNode和DataNode
+D. ZooKeeper集群
+
+[204][单项选择题][大数据应用与服务][中][Flink][D]
+204. 在Flink中，（）通常用于指定Flink作业的任务流图（JobGraph）。
+A. flink.xml
+B. job.conf
+C. flink.properties
+D. flink-config.yaml
+
+[205][单项选择题][大数据应用与服务][易][Flink][B]
+205. Flink的Web界面通常用于（）。
+A. 编写Flink作业
+B. 监控Flink集群
+C. 运行Flink作业
+D. 调试Flink作业
+
+[206][单项选择题][大数据应用与服务][易][Flink][C]
+206. Flink任务管理器（TaskManager）的作用是（）。
+A. 管理Flink集群的任务
+B. 管理Flink作业的状态
+C. 执行Flink作业的任务
+D. 部署Flink作业到集群
+
+[207][单项选择题][大数据应用与服务][难][Flink][B]
+207. Flink的TableAPI和SQL用于（）。
+A. 数据可视化
+B. 执行SQL查询
+C. 数据流分析
+D. 数据清洗
+
+[208][单项选择题][大数据应用与服务][难][Flink][A]
+208. Flink的分布式部署需要的组件是（）。
+A. JobManager和TaskManager
+B. JobClient和JobTracker
+C. Master和Slave
+D. Driver和Executor
+
+[209][单项选择题][大数据应用与服务][难][Flink][A]
+209. Flink的广播状态（BroadcastState）用于（）。
+A. 在所有任务之间共享状态
+B. 保持数据流的连续性
+C. 加速数据处理
+D. 控制数据流速度
+
+[210][单项选择题][大数据应用与服务][难][Flink][C]
+210. Flink的CEP（ComplexEventProcessing）库用于（），帮助检测和处理特定的事件模式。
+A. 执行复杂数据处理操作
+B. 处理图形数据
+C. 处理实时事件流
+D. 控制数据流速度
+
+[211][单项选择题][大数据应用与服务][难][Flink][B]
+211. Flink的容错机制是（）工作的，它定期记录数据流的状态，以便在发生故障时进行恢复。
+A. 基于备份数据
+B. 基于检查点
+C. 基于异常处理
+D. 基于数据重播
+
+[212][单项选择题][大数据应用与服务][中][Flink][B]
+212. 水位线的单位通常是（）。
+A. 秒
+B. 毫秒
+
+C. 分钟
+D. 小时
+
+[213][单项选择题][大数据应用与服务][中][Flink][D]
+213. Flink中的转换算子（TransformationOperator）通常用于（）。
+A. 计算作业的结果
+B. 控制作业的执行顺序
+C. 定义数据源
+D. 过滤和转换数据流
+
+[214][单项选择题][大数据应用与服务][中][Flink][A]
+214. 在Flink中，水位线是（）生成的。
+A. 基于系统时间的周期性
+B. 基于事件时间的周期性
+C. 由用户手动指定
+D. 实时
+
+[215][单项选择题][大数据应用与服务][中][Flink][B]
+215. Flink的数据源（Source）通常用于（）。
+A. 生成随机数据
+B. 从外部系统读取数据
+C. 存储计算结果
+D. 控制作业的并行度
+
+[216][单项选择题][大数据应用与服务][中][Flink][A]
+216. Flink的状态管理用于（），以支持容错性和状态化的计算。
+A. 存储和检索中间结果
+B. 控制数据流速度
+C. 定时触发窗口操作
+D. 执行数据清洗
+
+[217][单项选择题][大数据应用与服务][中][Flink][C]
+217. Flink中的Watermark是用来（），帮助Flink正确地处理迟到的事件。
+A. 测量数据流的速度
+B. 表示数据流的起点
+C. 处理乱序事件
+D. 控制数据流的大小
+
+[218][单项选择题][大数据应用与服务][中][Flink][C]
+218. Flink的窗口操作通常在（）执行，以对数据进行分组、聚合和统计。
+A. 数据产生时
+B. 数据进入Flink时
+C. 数据在窗口中间时
+D. 数据离开Flink时
+
+[219][单项选择题][大数据应用与服务][中][Flink][A]
+219. Flink中的事件时间（EventTime）是指（）。
+
+A. 事件发生的时间
+B. 事件进入Flink的时间
+C. 事件处理完成的时间
+D. 事件被记录的时间
+
+[220][单项选择题][大数据应用与服务][中][Flink][C]
+220. 在Flink中，窗口(Window)的作用是（）。
+A. 控制数据流的速度
+B. 对数据流进行分组
+C. 对数据流进行时间切片
+D. 对数据流进行过滤
+
+[221][单项选择题][大数据应用与服务][易][Flink][D]
+221. Flink的数据源可以是（）。
+A. 文件
+B. 消息队列
+C. 数据库
+D. 以上都是
+
+[222][单项选择题][大数据应用与服务][易][Flink][C]
+222. Flink支持的数据处理方式为（）。
+A. 批处理
+B. 流处理
+C. 以上都是
+D. 无法确定
+
+[223][单项选择题][大数据应用与服务][易][Flink][D]
+223. Flink支持处理各种类型的数据，包括（）数据。
+A. 结构化
+B. 半结构化
+C. 无结构化
+D. 以上都是
+
+[224][单项选择题][大数据应用与服务][易][Flink][B]
+224. Flink的核心概念之一是（）。
+A. 数据表
+B. 数据流
+C. 数据库
+D. 数据仓库
+
+[225][单项选择题][大数据应用与服务][中][Flume][C]
+225. Flume的事件可以包含哪些属性？（）
+A. Timestamp,Type,Body,Headers,Count
+B. Timestamp,Type,Body,Headers,ID
+C. Timestamp,Type,Body,Headers,SequenceID
+D. Timestamp,Type,Body,Headers,Number
+
+[226][单项选择题][大数据应用与服务][中][Flume][B]
+226. Flume的拦截器实现了哪个接口？（）
+A. ChannelInterceptor
+B. EventInterceptor
+C. SinkInterceptor
+D. SourceInterceptor
+
+[227][单项选择题][大数据应用与服务][难][Flume][C]
+227. Flume的默认Avro序列化方式是什么？（）
+A. JSON
+B. Binary
+C. Specific
+D. Generic
+
+[228][单项选择题][大数据应用与服务][易][Flume][D]
+228. Flume的哪个版本开始支持Avro作为数据传输格式？（）
+A. 1.X版本
+B. 2.X版本
+C. 3.X版本
+D. 4.X版本以后
+
+[229][单项选择题][大数据应用与服务][中][Flume][C]
+229. Flume的Kafka源类型是什么？（）
+A. A.KafkaSource
+B. KafkaSpout
+C. KafkaAvroSource
+D. KafkaEventSource
+
+[230][单项选择题][大数据应用与服务][易][Flume][B]
+230. Flume的哪个版本加入了Kafka作为源和汇点？（）
+A. 1.X版本
+B. 2.X版本
+C. 3.X版本
+D. 4.X版本
+
+[231][单项选择题][大数据应用与服务][易][Flume][B]
+231. Flume的事件传输方式是什么？（）
+A. pull-based
+B. push-based
+C. stream-based
+D. event-based
+
+[232][单项选择题][大数据应用与服务][中][Flume][C]
+232. Flume的源类型有哪些？（）
+A. Log4j,Kafka,HBase,自定义
+B. File,Kafka,HBase,自定义
+
+C. File,Kafka,HBase,Spooling,自定义
+D. File,Kafka,HBase,Spooling,Exec
+
+[233][单项选择题][大数据应用与服务][中][Flume][A]
+233. Flume的默认通道类型是什么？（）
+A. MemoryChannel
+B. FileChannel
+C. KafkaChannel
+D. JdbcChannel
+
+[234][单项选择题][大数据应用与服务][中][Flume][D]
+234. Flume的事件是什么？（）
+A. 数据项,记录,和文件
+B. 数据流,记录,和事件
+C. 数据项,记录,和消息
+D. 数据流,记录,和消息
+
+[235][单项选择题][大数据应用与服务][易][Flume][C]
+235. Flume的哪个版本开始支持Spoolingdirectorysource？（）
+A. Flume 1.0
+B. Flume 1.1
+C. Flume 1.2
+D. Flume 1.3
+
+[236][单项选择题][大数据应用与服务][易][Flume][B]
+236. Flume的哪个版本加入了对Thrift事件的的支持？（）
+A. Flume 1.0
+B. Flume 1.1
+C. Flume 1.2
+D. Flume 1.3
+
+[237][单项选择题][大数据应用与服务][易][Flume][D]
+237. Flume的哪个版本开始支持HTTP和HTTPS协议？（）
+A. Flume 1.0
+B. Flume 1.1
+C. Flume 1.2
+D. Flume 1.3
+
+[238][单项选择题][大数据应用与服务][易][Flume][C]
+238. Flume的哪个版本加入了对Avro事件的的支持？（）
+A. Flume 1.0
+B. Flume 1.1
+C. Flume 1.2
+D. Flume 1.3
+
+[239][单项选择题][大数据应用与服务][易][Flume][D]
+239. Flume的Sink组件负责什么？（）
+
+A. 将数据从Channel中读取并写入目标位置
+B. 将数据从Channel中读取并发送到下一组件
+C. 从Channel中读取数据并将其写入接收器
+D. 从Channel中读取数据并将其写入目标位置。
+
+[240][单项选择题][大数据应用与服务][易][Flume][C]
+240. Flume的Source组件负责什么？（）
+A. 接收数据并将其写入Channel
+B. 接收数据并将其转发到下一组件
+C. 从数据源读取数据并将其写入Channel
+D. 从数据源读取数据并将其写入接收器
+
+[241][单项选择题][大数据应用与服务][易][Flume][A]
+241. Flume的Channel组件负责什么？（）
+A. 临时存储从Source组件接收的数据
+B. 临时存储从下一组件接收的数据
+C. 在Source和Sink之间传递数据
+D. 在Source和Receiver之间传递数据
+
+[242][单项选择题][大数据应用与服务][易][Flume][A]
+242. Flume的核心组件有哪些？（）
+A. Source,Channel,and Sink
+B. Source,Channel,and Receiver
+C. Source,Buffer,and Sink
+D. Source,Router,and Channel
+
+[243][单项选择题][大数据应用与服务][易][Flume][B]
+243. Flume的哪个组件可以保证数据不会丢失？（）
+A. 通道
+B. 接收器
+C. 拦截器
+D. 源
+
+[244][单项选择题][大数据应用与服务][易][Flume][C]
+244. Flume如何处理故障恢复？（）
+A. 使用事务性机制
+B. 使用重试机制
+C. 使用断点续传机制
+D. 以上都不是
+
+[245][单项选择题][大数据应用与服务][中][Flume][A]
+245. Flume的哪个拦截器可以按类型区分事件？（）
+A. ETL拦截器
+B. 分区拦截器
+C. 以上都不是
+D. 以上都是
+
+[246][单项选择题][大数据应用与服务][易][Flume][C]
+246. Flume的哪个版本引入了Kafka作为其事件源和接收器？（）
+A. Flume 1.6
+B. Flume 1.7
+C. CDH 5.0
+D. CDH 5.1
+
+[247][单项选择题][大数据应用与服务][易][Flume][B]
+247. Flume的哪个组件用于将事件数据写入目标存储？（）
+A. Channel
+B. Sink
+C. Source和Channel
+D. Source和Sink
+
+[248][单项选择题][大数据应用与服务][中][Flume][A]
+248. Flume的事件Body可以包含什么类型的数据？（）
+A. String,Byte数组,字节流,Map<String, String>和自定义对象序列化后的数据。
+B. String,Map<String, String>和自定义对象序列化后的数据。
+C. Byte数组,字节流和自定义对象序列化后的数据。
+D. String和自定义对象序列化后的数据。
+
+[249][单项选择题][大数据应用与服务][中][Hive][B]
+249. 在Hive中，哪个配置参数用于指定Hive的执行模式，如本地模式或MapReduce模式（）？
+A. hive.execution.engine
+B. hive.execution.mode
+C. hive.mapred.mode
+D. hive.exec.mode
+
+[250][单项选择题][大数据应用与服务][中][Hive][C]
+250. 在Hive中，以下哪个配置参数用于指定Hive元数据存储的数据库类型（）？
+A. hive.metastore.uris
+B. hive.metastore.schema
+C. hive.metastore.db.type
+D. hive.metastore.db.url
+
+[251][单项选择题][大数据应用与服务][中][Hive][B]
+251. 在Hive中，以下哪个配置参数用于指定HDFS的名称节点地址（）。
+A. hive.metastore.uris
+B. fs.defaultFS
+C. hive.metastore.warehouse.dir hive.server2.thrift.port
+
+[252][单项选择题][大数据应用与服务][中][Hive][A]
+252. Hive中的配置文件通常位于哪个目录中（）？
+A. /etc/hive/conf
+B. /etc/hadoop/conf
+C. /etc/hive/
+
+D. /etc/hive/config
+
+[253][单项选择题][大数据应用与服务][中][Hive][A]
+253. Hive中分组的关键字是什么（）？
+A. group by
+B. order by
+C. distribute by
+D. sort by
+
+[254][单项选择题][大数据应用与服务][中][Hive][B]
+254. 关于Hive各个格式使用场景描述错误的是（）。
+A. Parquet对于大型查询的类型是高效的，对于扫描特定表格中的特定列的查询，Parquet特别有用
+B. 目前Parquet默认使用gzip压缩格式
+C. ORC可以支持复杂的数据结构（比如Map等）
+D. RCFile是一种行列存储相结合的存储方式
+
+[255][单项选择题][大数据应用与服务][中][Hive][D]
+255. 关于Hive用户自定义函数UDF的描述错误的是（）。
+A. UDF(User-Defined-Function)  一进一出
+B. UDAF(User- Defined Aggregation Funcation) 聚集函数，多进一出
+C. UDTF(User-Defined Table-Generating Functions) 一进多出
+D. 上传UDF jar包至Hive环境即可使用自定义函数
+
+[256][单项选择题][大数据应用与服务][中][Hive][C]
+256. 下面中不属于HIVE中的元数据信息（）。
+A. 表的名字
+B. 表的列和分区及其属性
+C. 表的属性（只存储内部表信息）
+D. 表的数据所在目录
+
+[257][单项选择题][大数据应用与服务][中][Hive][D]
+257. 关于Hive数据倾斜问题描述正确的是（）。
+A. 不需要了解业务，对业务进行数据探查无法解决数据倾斜
+B. 每一个数据倾斜的作业都需要优化
+C. 小文件合并不会解决数据倾斜的问题
+D. 可以适当的通过控制mapper和reducer来控制数据倾斜的问题
+
+[258][单项选择题][大数据应用与服务][中][Hive][D]
+258. 关于Hive查询通常延迟较高的原因描述错误的是（）。
+A. 由于没有索引，需要扫描整个表，因此延迟较高
+B. 由于MapReduce 本身具有较高的响应延迟，因此在利用MapReduce 执行Hive查询时，也会有较高的延迟响应
+C. 关系型数据库较于Hive底层的文件系统实现，执行延迟较低
+D. Hive查询延迟较于关系型数据库，延迟响一直都是很高的
+
+[259][单项选择题][大数据应用与服务][中][Hive][D]
+259. 关于Hive的SequenceFile格式描述正确的是（）。
+A. SequenceFile是二进制文件格式，以list的形式序列化到文件中
+
+B. SequenceFile存储方式：列存储
+C. SequenceFile不可分割、压缩
+D. SequenceFile优势是文件和Hadoop api中的MapFile是相互兼容的
+
+[260][单项选择题][大数据应用与服务][中][Hive][B]
+260. 关于HiveSQL编译描述正确的是（）。
+A. Hive SQL的Parser层是为了将SQL转化为执行计划的
+B. 逻辑层优化器会进行算子转换，优化合并不必要的算子操作
+C. MapReduce任务是需要遍历QueryBlock后生成的
+D. 编译器遍历AST Tree，抽象出查询的基本组成单元Operator Tree
+
+[261][单项选择题][大数据应用与服务][中][Hive][A]
+261. 关于Hive存储的文件格式描述错误的是（）。
+A. ORC格式是Hive一直支持的
+B. TEXTFILE是Hive的默认存储格式
+C. SequenceFile是一种二进制存储
+D. RC是ORC的前身
+
+[262][单项选择题][大数据应用与服务][中][Hive][D]
+262. 在hive中下列哪个命令不可以实现去重（）。
+A. distinct
+B. group by
+C. row_number
+D. having
+
+[263][单项选择题][大数据应用与服务][中][Hive][D]
+263. 关于Hivemetastore的三种模式的描述错误的是（）。
+A. Derby方式是内嵌的方式，也是默认的启动方式，一般用于单元测试
+B. local模式中，使用MySQL 本地部署实现metastore
+C. remote模式为远程MySQL
+D. Derby方式在同一时间只能有多个进程连接使用数据库
+
+[264][单项选择题][大数据应用与服务][中][Hive][D]
+264. 以下哪种不是Hive支持的数据类型（）。
+A. Struct
+B. Int
+C. Map
+D. Long
+
+[265][单项选择题][大数据应用与服务][中][Hive][B]
+265. 关于Hive描述正确的是（）。
+A. count函数必须开窗口才能使用
+B. max函数是窗口函数
+C. lead函数是聚合函数,不是窗口函数
+D. min函数是聚合函数,不是窗口函数
+
+[266][单项选择题][大数据应用与服务][中][Hive][B]
+266. 关于Hive内外表描述正确的是（）。
+A. 内部表数据由HDFS自身管理，外部表数据由Hive管理；
+B. 内部表数据存储的位置是hive.metastore.warehouse.dir设置配置（默认：/user/hive/warehouse）
+C. 外表存储必须指定LOCATION
+D. 内外表删除时，都会删除元数据和存储
+
+[267][单项选择题][大数据应用与服务][中][Hive][B]
+267. Hive是由哪家公司开源的（）。
+A. Google
+B. Facebook
+C. LinkedIn
+D. Netflix
+
+[268][单项选择题][大数据应用与服务][中][Hive][D]
+268. 关于Hive数据模型描述正确的是（）。
+A. Hive的元数据存储在HDFS中
+B. Hive的数据模型只包含：表、分区
+C. Hive的数据模型只包含：表、分区
+D. Hive的数据模型只包含：表、分区
+
+[269][单项选择题][大数据应用与服务][易][Hive][A]
+269. Hive是为了解决哪类问题（）？
+A. 海量结构化日志的数据统计
+B. 分布式组件调度
+C. 分布式组件调度
+D. 分布式组件调度
+
+[270][单项选择题][大数据应用与服务][中][Hive][D]
+270. 关于Hive和传统数据库的比较描述正确的是（）？
+A. Hive使用了查询语言HQL(Hive Query Language)，HQL与SQL没有任何关系
+B. Hive使用了查询语言HQL(Hive Query Language)，HQL与SQL不确定有没有关系
+C. Hive 是建立在 Hadoop 之上的，所有 Hive 的数据都是存储在 HDFS 中的，而数据库则可以将数据保存在块设备或者本地文件系统中
+D. Hive的针对数据仓库设计，针对的是读多写少的场景灕灕灕灕灕灕
+
+[271][单项选择题][大数据应用与服务][中][Hive][C]
+271. Hive中的哪个配置参数用于指定Hive表的默认分隔符（）？
+A. hive.default.delimiter
+B. hive.default.separator
+C. hive.default.field.delim
+D. hive.default.field.delim
+
+[272][单项选择题][大数据应用与服务][中][Hive][C]
+272. 要在Hive中启用数据列级别的访问控制（RBAC），应该设置哪个配置参数（）？
+A. hive.column.security.enabled
+B. hive.rbac.enabled
+
+C. hive.security.column.enabled
+D. hive.access.control.columns=true
+
+[273][单项选择题][大数据应用与服务][中][Hive][B]
+273. 在Hive中，以下哪个配置参数用于指定Hive执行计划的缓存目录（）？
+A. hive.query.plan.cache.dir
+B. hive.exec.plan.cache.dir
+C. hive.cache.plan.directory
+D. hive.query.cache.directory
+
+[274][单项选择题][大数据应用与服务][中][Hive][C]
+274. 若要在Hive中启用压缩数据存储，应该设置哪个配置参数（）？
+A. hive.compress.enabled
+B. hive.compress.enabled
+C. hive.compression.enabled
+D. hive.storage.compression.enabled
+
+[275][单项选择题][大数据应用与服务][中][Hive][C]
+275. 在Hive中，以下哪个配置参数用于指定Hive表的默认存储格式（）？
+A. hive.default.storage.format
+B. hive.default.file.format
+C. hive.default.format
+D. hive.table.default.format
+
+[276][单项选择题][大数据应用与服务][中][Hive][A]
+276. 在Hive中，以下哪个配置参数用于指定Hive的执行引擎为Spark（）？
+A. hive.execution.engine=spark
+B. hive.spark.execution.engine=true
+C. hive.spark.engine.enabled=true
+D. hive.query.engine=spark
+
+[277][单项选择题][大数据应用与服务][中][Hive][B]
+277. 在Hive中，以下哪个配置参数用于指定HiveCLI的历史命令记录文件名（）？
+A. hive.history.file.name
+B. hive.cli.history.file
+C. hive.command.log.filename
+D. hive.query.log.file
+
+[278][单项选择题][大数据应用与服务][中][Hive][A]
+278. Hive中的哪个配置参数用于指定Hive元数据存储的连接URL（）？
+A. hive.metastore.db.url
+B. hive.metastore.uri
+C. hive.metastore.connection.url
+D. hive.metastore.db.connection
+
+[279][单项选择题][大数据应用与服务][中][Hive][C]
+279. Hive中的自动分区是通过哪个配置参数启用的（）？
+
+A. hive.auto.partition
+B. hive.partition.auto
+C. hive.exec.dynamic.partition
+D. hive.partitioning.auto
+
+[280][单项选择题][大数据应用与服务][中][Hive][B]
+280. 在Hive中，以下哪个配置参数用于指定Hive服务器的端口号（）？
+A. hive.server.port
+B. hive.server2.thrift.port
+C. hive.server.rpc.port
+D. hive.thrift.server.port
+
+[281][单项选择题][大数据应用与服务][中][Hive][C]
+281. Hive的默认元数据存储是什么（）？
+A. MySQL
+B. PostgreSQL
+C. Derby
+D. Oracle
+
+[282][单项选择题][大数据应用与服务][中][Hive][C]
+282. 在Hive中，哪个配置参数用于指定HiveCLI的历史命令记录目录（）？
+A. hive.history.file.directory
+B. hive.query.log.dir
+C. hive.cli.history.directory
+D. hive.command.log.dir
+
+[283][单项选择题][大数据应用与服务][中][Hive][A]
+283. Hive中的哪个配置参数用于指定Hive的临时文件目录（）？
+A. hive.tmp.dir
+B. hive.temp.directory
+C. hive.temp.dir
+D. hive.tmp.directory
+
+[284][单项选择题][大数据应用与服务][中][Hive][A]
+284. 在Hive中，以下哪个配置参数用于指定Hive执行计划的输出目录（）？
+A. hive.query.plan.output.directory
+B. hive.exec.plan.output.directory
+C. hive.plan.output.directory
+D. hive.query.execution.directory
+
+[285][单项选择题][大数据应用与服务][中][Hive][A]
+285. 要在Hive中启用Kerberos认证，应该设置哪个配置参数（）？
+A. hive.security.authentication
+B. hive.kerberos.enabled
+C. hive.auth.kerberos
+D. ♂hive.authentication.method
+
+[286][单项选择题][大数据应用与服务][中][Docker][B]
+286. Docker配置文件的语法格式中，代表单个字符的符号是（）。
+A. *
+B. ?
+C. !
+D. ^
+
+[287][单项选择题][大数据应用与服务][中][Docker][B]
+287. Docker内置网络模式不包括（）。
+A. host模式
+B. mynet模式
+C. none模式
+D. bridge模式
+
+[288][单项选择题][大数据应用与服务][中][Docker][A]
+288. 使用create命令新建容器时，指定映射到本地主机端口的命令选项是（）。
+A. p
+B. h
+C. n
+D. i
+
+[289][单项选择题][大数据应用与服务][中][Docker][B]
+289. 制作镜像时，复制文件到镜像中使用的命令是（）。
+A. ADD
+B. COPY
+C. RUN
+D. CMD
+
+[290][单项选择题][大数据应用与服务][中][Docker][A]
+290. 强制删除容器tmp01的操作命令是（）。
+A. docker rm -f tmp01
+B. docker rm -v tmp01
+C. docker rm -l tmp01
+D. docker rm -I tmp01
+
+[291][单项选择题][大数据应用与服务][中][Docker][B]
+291. 使用Dockerrm命令删除容器时只删除容器的链接，需要使用的命令选项是（）。
+A. f
+B. l
+C. v
+D. i
+
+[292][单项选择题][大数据应用与服务][中][Docker][B]
+292. 使用create命令新建容器时，指定容器在网络中的别名的命令选项是（）。
+A. net-name
+B. net-alias
+
+C. network
+D. alias
+
+[293][单项选择题][大数据应用与服务][中][Docker][D]
+293. 查看Docker镜像信息的命令是（）。
+A. ls docker
+B. ls images
+C. docker list images
+D. docker images
+
+[294][单项选择题][大数据应用与服务][中][Docker][C]
+294. 获取远程仓库中Docker镜像的操作命令是（）。
+A. docker get
+B. docker push
+C. docker pull
+D. docker download
+
+[295][单项选择题][大数据应用与服务][中][Docker][D]
+295. 新构建一个名为mydocker的镜像的操作命令是（）。
+A. docker new mydocker
+B. docker build mydocker
+C. docker new -t mydocker
+D. docker build -t mydocker
+
+[296][单项选择题][大数据应用与服务][中][Docker][C]
+296. 在Centos中启动Docker服务的命令是（）。
+A. system start docker
+B. system enable docker
+C. systemctl start docker
+D. systemctl run docker
+
+[297][单项选择题][大数据应用与服务][中][Docker][A]
+297. 查看Docker版本号的操作命令是（）。
+A. docker -v
+B. docker --version
+C. docker -l
+D. docker -a
+
+[298][单项选择题][大数据应用与服务][中][Docker][B]
+298. Docker的三大核心不包括（）。
+A. 容器
+B. 算法
+C. 镜像
+D. 仓库
+
+[299][单项选择题][大数据应用与服务][中][Docker][C]
+299. Docker中的每一个工作都可以抽象为一个（）。
+
+A. 实例
+B. 进程
+C. Job
+D. 请求
+
+[300][单项选择题][大数据应用与服务][中][Docker][B]
+300. Docker运行的核心模块是（）。
+A. Docker Server
+B. Docker Engine
+C. Docker Client
+
+[301][单项选择题][大数据应用与服务][中][Docker][D]
+301. Dockerfile配置文件使用（）命令指定基础镜像。
+A. IMPORT
+B. GET
+C. OPEN
+D. FROM
+
+[302][单项选择题][大数据应用与服务][中][Docker][C]
+302. Docker的（）命令用于构建镜像。
+A. create
+B. add
+C. build
+D. new
+
+[303][单项选择题][大数据应用与服务][中][Docker][B]
+303. Docker的（）命令只支持将本地文件复制到容器中。
+A. ADD
+B. COPY
+C. SCP
+D. PUT
+
+[304][单项选择题][大数据应用与服务][中][Docker][B]
+304. Docker容器是在（）层面上实现虚拟化。
+A. 硬件层面
+B. 操作系统层面
+C. 应用程序层面
+
+[305][单项选择题][大数据应用与服务][中][Docker][C]
+305. Docker是基于（）实现的开源容器项目。
+A. C语言
+B. Java语言
+C. Go语言
+D. Python语言
+
+[306][单项选择题][大数据应用与服务][中][Docker][D]
+306. 在Docker数据管理中，数据卷可以提供的特性不包括（）。
+
+A. 数据卷可以在容器之间共享和重用
+B. 对数据卷内数据的修改立马生效
+C. 对数据卷的更新不影响镜像
+D. 挂载数据卷时要手工创建挂载目录
+
+[307][单项选择题][大数据应用与服务][中][Docker][B]
+307. Dockerfile中声明镜像内服务监听的端口的指令是（）。
+A. LISTEN
+B. EXPOSE
+C. ARG
+D. MONITOR
+
+[308][单项选择题][大数据应用与服务][中][Docker][D]
+308. 将一个已经创建的容器导出到一个文件使用的操作命令是（）。
+A. docker import
+B. docker load
+C. docker output
+D. docker export
+
+[309][单项选择题][大数据应用与服务][中][Docker][C]
+309. Dockerfile中指定环境变量的指令是（）。
+A. WORKDIR
+B. SHELL
+C. ENV
+D. ENTRYPOINT
+
+[310][单项选择题][大数据应用与服务][中][Docker][B]
+310. dockerfile文件的作用是（）。
+A. 普通文件
+B. 用于自定义镜像
+C. 用于保存容器配置
+D. 用于存放docker配置
+
+[311][单项选择题][大数据应用与服务][中][Docker][A]
+311. 在Docker的运行过程中，对镜像的操作不包括（）。
+A. delete
+B. search
+C. pull
+D. push
+
+[312][单项选择题][大数据应用与服务][中][Docker][A]
+312. 使用Dockerrun命令运行一个容器时，通过参数（）可启动一个bash允许用户进行交互。
+A. it
+B. ia
+C. nt
+D. na
+
+[313][单项选择题][大数据应用与服务][中][Docker][C]
+313. 将nginx容器接入自定义的myops网络的操作命令是（）。
+A. docker network join myops nginx
+B. docker network conn myops nginx
+C. docker network connect myops nginx
+D. docker network connect nginx myops
+
+[314][单项选择题][大数据应用与服务][中][Docker][D]
+314. 下列（）不是Docker项目中用于文件存储的数据库。
+A. MYSQL
+B. MongoDB
+C. Redis
+D. Kafka
+
+[315][单项选择题][大数据应用与服务][中][Docker][A]
+315. 搜索nginx引擎的操作命令是（）。
+A. docker search nginx
+B. docker pull nginx
+C. docker push nginx
+D. docker rm nginx
+
+[316][单项选择题][大数据应用与服务][中][Docker][B]
+316. 查看Docker所有容器的命令是（）。
+A. docker ps
+B. docker ps -a
+C. docker ps all
+D. docker all
+
+[317][单项选择题][大数据应用与服务][中][Docker][A]
+317. 停止一个容器的操作命令是（）。
+A. docker stop
+B. docker shutdown
+C. docker shift
+D. docker pause
+
+[318][单项选择题][大数据应用与服务][中][Docker][C]
+318. 允许开发人员为容器分配MAC地址的是（）。
+A. 网桥网络
+B. 覆盖网络
+C. 驱动网络
+D. 主机网络
+
+[319][单项选择题][大数据应用与服务][中][Docker][A]
+319. 启动一个容器的操作命令是（）。
+A. docker start
+B. docker open
+
+C. docker new
+D. docker go
+
+[320][单项选择题][大数据应用与服务][中][Docker][D]
+320. 创建一个容器的操作命令是（）。
+A. docker add
+B. docker new
+C. docker build
+D. docker create
+
+[321][单项选择题][大数据应用与服务][中][ZooKeeper][A]
+321. 在ZooKeeper中，节点可以设置监听器吗？（）
+A. 是，可以设置监听器
+B. 否，节点没有监听功能
+C. 取决于节点的类型
+D. 取决于节点的权限设置
+
+[322][单项选择题][大数据应用与服务][中][ZooKeeper][C]
+322. 在ZooKeeper中，Watcher是一次性的吗？（）
+A. 是，一旦触发就无法再次使用
+B. 否，可以反复使用
+C. 取决于Watcher的类型
+D. 取决于节点的类型
+
+[323][单项选择题][大数据应用与服务][中][ZooKeeper][D]
+323. 在ZooKeeper中，事务日志（transactionlog）用于记录（）。
+A. 节点的数据变更操作
+B. 节点的子节点变更操作
+C. 节点的ACL变更操作
+D. 所有节点的操作
+
+[324][单项选择题][大数据应用与服务][中][ZooKeeper][B]
+324. 在ZooKeeper中，Watcher是在（）被触发。
+A. 在节点数据变更之前
+B. 在节点数据变更之后
+C. 在节点数据变更期间
+D. 取决于Watcher的设置
+
+[325][单项选择题][大数据应用与服务][中][ZooKeeper][A]
+325. 在ZooKeeper中，SEQUENTIAL节点的特点是（）。
+A. 节点名称具有顺序性
+B. 节点数据具有顺序性
+C. 节点的触发器具有顺序性
+D. 节点的ACL具有顺序性
+
+[326][单项选择题][大数据应用与服务][中][ZooKeeper][A]
+326. 在ZooKeeper中，EPHEMERAL节点的特点是（）。
+
+A. 临时创建，会话结束后自动删除
+B. 持久创建，会话结束后仍然保留
+C. 只能由Leader节点创建
+D. 只能由Follower节点创建
+
+[327][单项选择题][大数据应用与服务][中][ZooKeeper][A]
+327. ZooKeeper中的一次读操作是原子的吗？（）
+A. 是，读操作是原子的
+B. 否，读操作可能不是原子的
+C. 取决于读操作的类型
+D. 取决于节点的类型
+
+[328][单项选择题][大数据应用与服务][中][ZooKeeper][A]
+328. ZooKeeper中的一次写操作是原子的吗？（）
+A. 是，写操作是原子的
+B. 否，写操作可能不是原子的
+C. 取决于写操作的类型
+D. 取决于节点的类型
+
+[329][单项选择题][大数据应用与服务][中][ZooKeeper][B]
+329. 关于ZooKeeper临时节点的说法正确的是（）。
+A. 创建临时节点的命令为：create -s /tmp myvalue
+B. 一旦会话结束，临时节点将被自动删除
+C. 临时节点不能手动删除
+D. 临时节点允许有子节点
+
+[330][单项选择题][大数据应用与服务][中][ZooKeeper][A]
+330. 在ZooKeeper中，节点的数据版本是如何维护的？（）
+A. 自动递增
+B. 手动指定
+C. 根据节点的创建时间确定
+D. 随机生成
+
+[331][单项选择题][大数据应用与服务][中][ZooKeeper][C]
+331. ZooKeeper中的一致性协议ZAB是基于（）算法实现。
+A. 2PC（Two-Phase Commit）算法
+B. Raft算法
+C. Paxos算法
+D. 3PC（Three-Phase Commit）算法
+
+[332][单项选择题][大数据应用与服务][中][ZooKeeper][D]
+332. 在ZooKeeper中，关于节点的ACL（访问控制列表）说法错误的是（）。
+A. ACL可以用于控制节点的读写权限
+B. ACL可以定义多个权限组合
+C. ACL可以设置到子节点上并继承父节点的权限
+D. ACL只能设置在持久节点上
+
+[333][单项选择题][大数据应用与服务][中][ZooKeeper][D]
+333. 关于ZooKeeper说法错误的是（）。
+A. ZooKeeper是一个高可用的分布式数据管理和协调框架
+B. 能够很好的保证分布式环境中数据的一致性
+C. 越来越多的分布式系统（Hadoop、HBase、Kafka）中使用ZooKeeper
+D. Hadoop的高可用不需要用到ZooKeeper
+
+[334][单项选择题][大数据应用与服务][中][ZooKeeper][D]
+334. ZooKeeper中的Watcher是（）。
+A. 监视节点数据变更的机制
+B. 监视节点子节点变更的机制
+C. 监视节点连接状态的机制
+D. 所有选项都正确
+
+[335][多选选择题][大数据应用与服务][中][Kafka][AC]
+335. Kafka的消息传递可以保证消息的可靠性传递通过（）。
+A. 复制机制
+B. 冗余机制
+C. 重试机制
+D. 容错机制
+
+[336][多选选择题][大数据应用与服务][中][Kafka][AB]
+336. Kafka的消息传递保证可以是（）。
+A. 最多一次
+B. 至少一次
+C. 正好一次
+D. 恰好两次
+
+[337][多选选择题][大数据应用与服务][中][Kafka][ABC]
+337. Kafka的消费者可以以以下哪种方式进行消息的并行处理？（）
+A. 多线程
+B. 多进程
+C. 多节点
+D. 多分区
+
+[338][多选选择题][大数据应用与服务][易][Kafka][ABCD]
+338. Kafka的特性（）。
+A. 高吞吐量、低延迟
+B. 可扩展性、持久性、可靠性
+C. 容错性
+D. 高并发
+
+[339][多选选择题][大数据应用与服务][易][Kafka][ABC]
+339. Kafka的核心组件包括（）。
+A. Producer
+B. Consumer
+
+C. Broker
+D. Schema Registry
+
+[340][多选选择题][大数据应用与服务][中][Kafka][ABC]
+340. 关于partition中的数据是如何保持到硬盘上的，说法正确的是（）。
+A. 一个topic分为好几个partition，每一个partition是以文件夹的形式保持在broker节点上面的
+B. 每一个分区的命名是从序号0开始递增
+C. 每一个partition目录下多个segment文件（包含xx.index，xx.log）,默认是1G
+D. 每个分区里面的消息是有序的，数据是一样的
+
+[341][多选选择题][大数据应用与服务][难][Kafka][AC]
+341. zookeeper在kafka中的作用（）。
+A. kafka 将元数据信息维护在zookeeper上
+B. kafka的producer、consumer、topic、partition都需要依赖zookeeper
+C. kafka使用zookeeper来实现动态的集群扩展
+D. 发送到topic的数据需要经过zookeeper
+
+[342][多选选择题][大数据应用与服务][难][Kafka][ABCD]
+342. Kafka相对传统技术有什么优势说法正确的是♂（）。
+A. 快速:单一的Kafka代理可以处理成千上万的客户端，每秒处理数兆字节的读写操作。
+B. 可伸缩:在一组机器上对数据进行分区和简化，以支持更大的数据
+C. 持久:消息是持久性的，并在集群中进行复制，以防止数据丢失
+D. 设计:它提供了容错保证和持久性
+
+[343][多选选择题][大数据应用与服务][中][Kafka][ABCD]
+343. kafka容错性说话正确的是（）。
+A. 允许集群中节点失败（若副本数量为n,则允许n-1个节点失败）
+B. 杀死集群中的主节点还是可以使用
+C. 杀死集群中所有的副节点还是可以使用
+D. 无论结束的是主还是副broker，都不会影响kafka使用，只要还有一个副本
+
+[344][多选选择题][大数据应用与服务][难][Kafka][ABCD]
+344. Kafka负载均衡原理说法正确的是（）。
+A. producer根据用户指定的算法，将消息发送到指定的partition
+B. 存在多个partiiton，每个partition有自己的replica，每个replica分布在不同的Broker节点上
+C. 多个partition需要选取出lead partition，lead partition负责读写，并由zookeeper负责fail over
+D. 通过zookeeper管理broker与consumer的动态加入与离开
+
+[345][多选选择题][大数据应用与服务][易][Kafka][ABC]
+345. Kafka的消息传递可以使用的序列化器包括（）。
+A. JSON
+B. Avro
+C. Protobuf
+D. XML
+
+[346][多选选择题][大数据应用与服务][中][Kafka][ABC]
+346. Kafka的消息传递可以使用的认证机制包括（）。
+
+A. SSL/TLS
+B. SASL
+C. OAuth
+D. JWT
+
+[347][多选选择题][大数据应用与服务][易][Spark][ABCD]
+347. MLlib包括（）。
+A. 分类模型
+B. 聚类模型
+C. 特征抽取
+D. 统计模型
+
+[348][多选选择题][大数据应用与服务][中][Spark][AC]
+348. 下面关于SparkMLlib库的描述正确的是（）。
+A. MLlib库从1.2版本以后分为两个包：spark.mllib和spark.ml
+B. spark.mllib包含基于DataFrame的原始算法API
+C. spark.mllib包含基于RDD的原始算法API
+D. spark.ml则提供了基于RDD的、高层次的API
+
+[349][多选选择题][大数据应用与服务][中][Spark][ABC]
+349. 以下是Spark中executor的作用是（）。
+A. 保存计算的RDD分区数据
+B. 向Driver反向注册
+C. 接受Driver端发送来的任务Task,作用在RDD上进行执行
+D. 做资源调度任务
+
+[350][多选选择题][大数据应用与服务][中][Spark][ABCD]
+350. 与hadoop相比，Spark主要有（）优点。
+A. 提供多种数据集操作类型而不仅限于MapReduce
+B. 数据集中式计算而更加高效
+C. 提供了内存计算，带来了更高的迭代运算效率
+D. 基于DAG的任务调度执行机制+C:F
+
+[351][多选选择题][大数据应用与服务][中][Spark][ACD]
+351. 下列属于RDD的转换算子的是（）。
+A. groupByKey()
+B. reduce()
+C. reduceByKey()
+D. map()
+
+[352][多选选择题][大数据应用与服务][中][Spark][ABC]
+352. 下列属于RDD的行动算子的是（）。
+A. count()
+B. first()
+C. take()
+D. filter()
+
+[353][多选选择题][大数据应用与服务][中][Spark][BCD]
+353. （）是流计算的处理流程。
+A. 实时数据存储
+B. 实时数据计算
+C. 实时查询服务
+D. 实时数据采集
+
+[354][多选选择题][大数据应用与服务][难][Spark][ABCD]
+354. 关于spark中数据倾斜引发原因正确的选项有（）。
+A. key本身分布不均衡
+B. 计算方式有误
+C. 过多的数据在一个task里面
+D. shuffle并行度不够
+
+[355][多选选择题][大数据应用与服务][难][Spark][AD]
+355. 关于spark容错说法错误的有（）。
+A. 在容错机制中，如果一个节点死机了，而且运算窄依赖，则只要把丢失的父RDD分区重算即可，依赖于其他节点
+B. 宽依赖开销更大
+C. Checkpoint可以节约大量的系统资源
+D. RDD的容错机制是基于Spark Streaming的容错机制
+
+[356][多选选择题][大数据应用与服务][中][Spark][AB]
+356. 从RDD转换得到DataFrame包含两种典型的方法，分别是（）。
+A. 利用反射机制推断RDD模式
+B. 使用编程方式定义RDD模式
+C. 利用投影机制推断RDD模式
+D. 利用互联网机制推断RDD模式
+
+[357][多选选择题][大数据应用与服务][中][Spark][ABD]
+357. Task运行不在以下选项中Executor上的工作单元有（）。
+A. Driver program
+B. spark master
+C. worker node
+D. Cluster manager
+
+[358][多选选择题][大数据应用与服务][中][Spark][BCD]
+358. Stage的Task的数量不是由（）决定。
+A. Partition
+B. Job
+C. Stage
+D. TaskScheduler
+
+[359][多选选择题][大数据应用与服务][中][Spark][BCD]
+359. Spark要想很好的支持SQL，需要完成三大过程。这三大过程包括（）。
+A. 加载load
+
+B. 解析parser
+C. 优化optimizer
+D. 执行execution
+
+[360][多选选择题][大数据应用与服务][易][Spark][ABD]
+360. spark的特点包括（）。
+A. 快速
+B. 通用
+C. 可延伸
+D. 兼容性
+
+[361][多选选择题][大数据应用与服务][中][Spark][ACD]
+361. SparkStreaming的基本输入源有（）。
+A. 文件流
+B. kafka
+C. 套接字流
+D. RDD队列流
+
+[362][多选选择题][大数据应用与服务][中][Spark][ABD]
+362. Sparkdriver的功能是（）。
+A. 作业的主进程
+B. 负责了作业的调度
+C. 负责向HDFS申请资源
+D. 负责作业的解析
+
+[363][多选选择题][大数据应用与服务][中][Spark][AC]
+363. 要读取people.json文件生成DataFrame，可以使用下列（）命令。
+A. spark.read.json("people.json")
+B. spark.read.text("people.json")
+C. spark.read.format("json").load("people.json")
+D. spark.read.format("csv").load("people.json")
+
+[364][多选选择题][大数据应用与服务][中][Spark][AD]
+364. RDD的操作主要是（）操作。
+A. 转换算子操作
+B. 分组操作
+C. 读写操作
+D. 行动算子操作
+
+[365][多选选择题][大数据应用与服务][中][Spark][ACD]
+365. SparkContext可以从（）读取数据。
+A. 本地磁盘
+B. web
+C. hdfs
+D. 内存
+
+[366][多选选择题][大数据应用与服务][易][Spark][AD]
+366. RDD有（）缺陷。
+A. 不支持细粒度的写和更新操作(如网络爬虫)
+B. 基于内存的计算
+C. 拥有schema信息
+D. 不支持增量迭代计算
+
+[367][多选选择题][大数据应用与服务][难][Spark][ABC]
+367. Master的ElectedLeader事件后不做（）操作。
+A. 通知driver
+B. 通知worker
+C. 注册application
+D. 直接ALIVE
+
+[368][多选选择题][大数据应用与服务][易][Sqoop][ABCD]
+368. 下面是使用Sqoop将数据从Hive导入到MySQL的具体步骤（）。
+A. 创建Hive表
+B. 插入数据
+C. 使用Sqoop导出数据
+D. 在MySQL中查看数据
+
+[369][多选选择题][大数据应用与服务][难][Sqoop][AD]
+369. 下列选项中,属于Sqoop命令的参数有（）。
+A. import
+B. output
+C. input
+D. export
+
+[370][多选选择题][大数据应用与服务][易][Sqoop][ABC]
+370. 以下哪些属于ETL工具（）。
+A. sqoop
+B. flume
+C. kafka
+D. sqark
+
+[371][多选选择题][大数据应用与服务][易][Sqoop][ABC]
+371. 在使用Sqoop将数据从Hive导入到MySQL之前，需要确保以下条件已经满足（）。
+A. 已经安装了Hadoop集群和Hive数据库
+B. 已经安装了MySQL数据库，并且可以连接到MySQL数据库
+C. 已经安装了Sqoop，并且可以在命令行中运行Sqoop命令
+D. 已经安装好JAVA
+
+[372][多选选择题][大数据应用与服务][中][Sqoop][ABC]
+372. 当使用Sqoop进行数据导出时，以下哪些（）选项是正确的？
+A. Sqoop可以使用多个mapper同时进行数据导出
+B. Sqoop导出的数据可以按照指定的列进行排序
+C. Sqoop导出的数据可以插入到已存在的HDFS目录中
+
+D. Sqoop导出的数据可以删除已存在的HDFS目录
+
+[373][多选选择题][大数据应用与服务][易][Sqoop][ABCD]
+373. 当使用Sqoop将数据从MySQL导入到HDFS时，以下（）参数可以使用？
+A. --connect
+B. --username
+C. --password
+D. --table
+
+[374][多选选择题][大数据应用与服务][难][Sqoop][AC]
+374. Sqoop中哪些参数可以用于指定要导入/导出的表？（）
+A. --table
+B. --column
+C. --where
+D. --order
+
+[375][多选选择题][大数据应用与服务][中][Sqoop][AC]
+375. Sqoop中的--hive-drop-import-delims参数有什么作用？（）
+A. 在将数据从MySQL导入到Hive时，删除MySQL中存在的所有分隔符
+B. 在将数据从MySQL导入到Hive时，删除MySQL中存在的所有换行符
+C. 在将数据从MySQL导入到Hive时，删除Hive中存在的所有分隔符
+D. 在将数据从MySQL导入到Hive时，删除Hive中存在的所有换行符
+
+[376][多选选择题][大数据应用与服务][难][Sqoop][ABCD]
+376. Sqoop是一个用于在Hadoop和结构化数据存储（如关系型数据库）之间传输数据的工具。以下哪些（）是 Sqoop的主要参数？
+A. --connect
+B. --username
+C. --table
+D. -target-dir
+
+[377][多选选择题][大数据应用与服务][易][Sqoop][AB]
+377. Sqoop目前支持两种增量导入模式，分别是（）和（）模式。
+A. lastmodified
+B. append
+C. --table
+D. -target-dir
+
+[378][多选选择题][大数据应用与服务][中][Hadoop][ABCD]
+378. Docker中，容器健康检查（Healthcheck）可配置的核心参数有（）。
+A. --health-cmd。
+B. --health-interval。
+C. --health-retries。
+D. --health-timeout。
+
+[379][多选选择题][大数据应用与服务][中][Hadoop][ACD]
+379. Linux的特点是以下（）方面。
+
+A. 开放源代码的程序软件，可自由修改。
+B. 与Unix系统不兼容，具备几乎所有Unix的优秀特性。
+C. 可自由传播，免费使用，无任何商业化版权制约。
+D. 适合Intel等x90 CPU系列架构的计算机。
+
+[380][多选选择题][大数据应用与服务][中][Hadoop][BCD]
+380. 以下哪些组件属于Hadoop生态圈（）。
+A. MySQL
+B. Hive
+C. HDFS
+D. Sqoop
+
+[381][多选选择题][大数据应用与服务][中][Hadoop][ABC]
+381. 以下哪些是yarn-site.xml配置文件主要参数（）。
+A. yarn.resourcemanager.address
+B. yarn.resourcemanager.scheduler.address
+C. yarn.resourcemanager.admin.address
+D. yarn.nodemanager.oux-services
+
+[382][多选选择题][大数据应用与服务][中][Hadoop][ABD]
+382. 启动HDFS至少需要启动（）进程。 
+A.NameNode 
+B.ResourceManager 
+C.SecondaryNameNode 
+D.DataNode
+
+[383][多选选择题][大数据应用与服务][中][Hadoop][ABD]
+383. Hadoop集群的三大核心组件是（）。 
+A.HDFS 
+B.MapReduce 
+C.Zookeeper 
+D.YARN
+
+[384][多选选择题][大数据应用与服务][中][Hadoop][AC]
+384. Hadoop核心主要由（）部分组成。
+A. HDFS
+B. DFS
+C. MapReduce
+D. RDD
+
+[385][多选选择题][大数据应用与服务][中][Hadoop][ABC]
+385. 关于HadoopHDFS的文件操作，正确的是（）。
+A. HDFS可以创建文件并写入数据
+B. HDFS可以查看文件内容
+C. HDFS可以创建目录
+D. HDFS可以更改文件内容
+
+[386][多选选择题][大数据应用与服务][中][Hadoop][ABCD]
+386. hadoopHA启动后，以下哪些进程运行在master（）？
+A. QuorumPeerMain 
+B. SecondaryNameNode 
+C. Namenode
+D. ResourceManager
+
+[387][多选选择题][大数据应用与服务][中][Hadoop][ABC]
+387. Hadoop的运行模式分为以下（）种。
+A. 单机模式
+B. 伪分布模式
+C. 全分布模式
+D. 主备模式
+
+[388][多选选择题][大数据应用与服务][中][Hadoop][AB]
+388. Hadoop的优点有哪些（）？
+A. 扩容能力强
+B. 成本低
+C. 速度快
+D. 占用资源少
+
+[389][多选选择题][大数据应用与服务][中][Hadoop][ABC]
+389. HadoopHDFS自身的局限性包括（）。
+A. 不适合做低延迟、细粒度访问
+B. 无法高效存储大量的小文件
+C. 不支持多文件的写入及任意修改文件
+D. 无法实现数据的冗余备份存储
+
+[390][多选选择题][大数据应用与服务][中][Hadoop][AB]
+390. Kafka生产者中，用于控制消息可靠性而非吞吐量的配置参数有（）。
+A. acks。
+B. retries。
+C. batch.size。
+D. linger.ms。
+
+[391][多选选择题][大数据应用与服务][中][Hadoop][AC]
+391. 下列Hive操作中，属于元数据操作而非MR/Spark计算任务的是（）。
+A. SHOW TABLES。
+B. SELECT * FROM table LIMIT 1。
+C. DESC FORMATTED table。
+D. CREATE TABLE AS SELECT。
+
+[392][多选选择题][大数据应用与服务][中][Hadoop][BC]
+392. Flink中，DataStream转换为Table时，必须依赖的组件或配置有（）。
+A. 依赖模式匹配（Pattern Matching）。
+B. 配置表环境（TableEnvironment）。
+C. 类型信息（TypeInformation）。
+D. 启动检查点（Checkpoint）。
+
+[393][多选选择题][大数据应用与服务][中][Hadoop][AC]
+393. Docker容器中，Data Volume数据卷的主要作用包括（）。
+A. 实现容器数据持久化。
+B. 提升容器启动速度。
+C. 实现容器间数据共享。
+D. 替代容器镜像的底层存储。
+
+[394][多选选择题][大数据应用与服务][中][Hadoop][ACD]
+394. HDFS中，SecondaryNameNode的主要功能不包括（）。
+A. 成为NameNode的热备（Standby）。
+B. 辅助合并EditLog和FSImage。
+C. 存储完整的文件系统元数据。
+D. 处理Client的读请求转发。
+
+[395][多选选择题][大数据应用与服务][中][Hadoop][ABD]
+395. Spark宽依赖（Wide Dependency）的特征包括（）。
+A. 涉及多个分区数据交互。
+B. 会触发Shuffle。
+C. 父RDD与子RDD分区一对一。
+D. 是Stage划分的依据。
+
+[396][多选选择题][大数据应用与服务][中][Hadoop][AB]
+396. Sqoop导入数据时，--split-by参数的作用包括（）。
+A. 指定分片列。
+B. 优化MapReduce并行度。
+C. 强制指定主键。
+D. 决定数据压缩格式。
+
+[397][多选选择题][大数据应用与服务][中][Hadoop][ABD]
+397. Hive中，分区表（Partition Table）的优点包括（）。
+A. 避免全表扫描，提升查询速度。
+B. 可以实现动态分区插入。
+C. 降低数据存储冗余。
+
+D. 一个分区对应一个HDFS目录。
+
+[398][多选选择题][大数据应用与服务][中][Hadoop][ABC]
+398. Kafka消费者组中，Rebalance重平衡触发的条件有（）。
+A. 成员数发生变化。
+B. 订阅主题数发生变化。
+C. 分区数发生变化。
+D. 消费者启动时间延迟。
+
+[399][多选选择题][大数据应用与服务][中][Hadoop][ABD]
+399. Docker镜像的分层（Layer）机制带来的好处有（）。
+A. 镜像共享体积更小。
+B. 增量构建速度快。
+C. 降低容器启动CPU开销。
+D. 每一层都可独立版本管理。
+
+[400][多选选择题][大数据应用与服务][中][Hadoop][ABC]
+400. Spark Streaming实现Exactly-Once语义，需要解决的关键点包括（）。
+A. 数据源重放机制。
+B. 输出结果幂等性。
+C. 元数据容错。
+D. 关闭WAL预写日志。
+
+[401][多选选择题][大数据应用与服务][中][Hadoop][ACD]
+401. Flink的状态后端（State Backend）中，RockDBStateBackend的特点包括（）。
+A. 支持大状态存储。
+B. 读写性能高于MemoryStateBackend。
+C. 数据持久化到HDFS。
+D. 支持增量Checkpoint。
+
+[402][多选选择题][大数据应用与服务][中][Hadoop][ABC]
+402. Hadoop YARN中，资源调度器包含的类型有（）。
+A. FIFO Scheduler。
+B. Capacity Scheduler。
+C. Fair Scheduler。
+D. Spark Scheduler。
+
+[403][多选选择题][大数据应用与服务][中][Hadoop][ABD]
+403. Spark的广播变量（Broadcast Variable）适用于以下哪些场景？（）
+A. 大表与小表Join的小表广播。
+B. 全局共享配置参数。
+C. 每个Task独立修改的计数器。
+D. 跨节点共享只读数据集。
+
+[404][多选选择题][大数据应用与服务][中][Hadoop][ABC]
+404. Flume的拦截器（Interceptor）可以实现的功能有（）。
+A. 过滤特定Header的Event。
+
+B. 动态添加时间戳Header。
+C. 序列化Event体。
+D. 直接修改Event存储路径。
+
+[405][多选选择题][大数据应用与服务][中][Hadoop][ABD]
+405. 大数据集群中，数据倾斜的典型表现包括（）。
+A. 个别Reducer任务处理时间过长。
+B. 数据分布不均匀。
+C. 集群CPU整体满载。
+D. Shuffle文件大小悬殊。
+
+[406][多选选择题][大数据应用与服务][中][Hadoop][ABC]
+406. Kafka的生产者拦截器（Producer Interceptor）可以实现的功能有（）。
+A. 消息发送前的加密。
+B. 消息合法性校验。
+C. 修改消息的Key。
+D. 替代分区器（Partitioner）逻辑。
+
+[407][多选选择题][大数据应用与服务][中][Hadoop][ABC]
+407. Flink中，处理函数（Process Function）相比基础转换算子的优势有（）。
+A. 可以访问定时器（Timer）。
+B. 可以操作底层状态。
+C. 支持侧输出流（Side Output）。
+D. 执行效率高于Map/FlatMap。
+
+[408][多选选择题][大数据应用与服务][中][Hadoop][ABC]
+408. 针对Flink背压（Backpressure）问题，有效的排查方法包括（）。
+A. 监控Task的InFlight数据。
+B. 分析Buffer占用情况。
+C. 定位下游消费慢的节点。
+D. 重启JobManager。
+
+[409][多选选择题][大数据应用与服务][中][Hadoop][ABD]
+409. Docker容器网络中，Overlay网络的特性包括（）。
+A. 支持跨主机容器通信。
+B. 依赖KV存储集群。
+C. 性能优于Host网络。
+D. 支持加密VXLAN隧道。
+
+[410][多选选择题][大数据应用与服务][中][Hadoop][ABC]
+410. Hive中，Vectorization向量化查询的优化原理包括（）。
+A. 批量数据处理。
+B. 减少函数调用开销。
+C. 利用CPU寄存器优化。
+D. 替代MR引擎。
+
+[411][多选选择题][大数据应用与服务][中][Hadoop][ABD]
+411. Flink的状态后端中，MemoryStateBackend的局限性有（）。
+A. 受限于JVM堆内存。
+B. 不支持大状态。
+C. 故障恢复速度慢。
+D. 不支持增量Checkpoint。
+
+[412][多选选择题][大数据应用与服务][中][Hadoop][ABD]
+412. Hive中，外部表（External Table）的核心特点有（）。
+A. 删除表仅删除元数据。
+B. 数据存储在自定义HDFS路径。
+C. 不支持分区/分桶。
+D. 适合共享数据场景。
+
+[413][多选选择题][大数据应用与服务][中][Hadoop][ABD]
+413. Docker中，容器资源限制可配置的核心参数有（）。
+A. --cpus。
+B. --memory。
+C. --network。
+D. --pids-limit。
+
+[414][多选选择题][大数据应用与服务][中][Hadoop][BC]
+414. Kafka中，主题（Topic）分区数设计的核心考量有（）。
+A. 集群磁盘容量。
+B. 生产者吞吐量。
+C. 消费者并发数。
+D. 消息大小。
+
+[415][多选选择题][大数据应用与服务][中][Hadoop][ABC]
+415. Flink中，水位线（Watermark）的核心作用有（）。
+A. 标记事件时间的进度。
+B. 触发窗口计算。
+C. 处理乱序数据。
+D. 替代事件时间分配器。
+
+[416][多选选择题][大数据应用与服务][易][Flink][ABC]
+416. Flink支持的部署模式有（）。
+A. Standalone模式
+B. Local模式
+C. YARN集群模式
+D. HDFS模式
+
+[417][多选选择题][大数据应用与服务][易][Flink][ABD]
+417. Flink整个系统包含（）三个部分。
+A. Client
+B. TaskManager
+C. DataSet
+
+D. JobManager
+
+[418][多选选择题][大数据应用与服务][中][Flink][ABD]
+418. Flink有哪些状态存储方式（）。
+A. RocksDBStateBackend
+B. MemoryStateBackend
+C. Kafka
+D. FsStateBackend
+
+[419][多选选择题][大数据应用与服务][易][Flink][ABD]
+419. Flink是实时计算的代表技术之一，以下针对Flink表述正确的有（）。
+A. Flink是构建在数据流之上的一款有状态计算框架
+B. Flink可对有限数据流和无限数据流进行有状态或无状态的计算
+C. Flink无法对大规模的数据进行快速计算
+D. Flink能够部署在各种集群环境
+
+[420][多选选择题][大数据应用与服务][易][Flink][ABCD]
+420. Flink流式处理的数据源类型包括（）。
+A. Collections
+B. JDBC
+C. Socket Streams
+D. Files
+
+[421][多选选择题][大数据应用与服务][易][Flink][AB]
+421. Flink核心组成部分提供了面向（）的接口。
+A. 批处理
+B. 流处理
+C. 表处理
+D. 复杂事件处理
+
+[422][多选选择题][大数据应用与服务][中][Flink][ABCD]
+422. Flink的主要特性包括（）。
+A. 精确一次的状态一致性保障
+B. 批流一体化
+C. 精密的状态管理
+D. 事件时间支持
+
+[423][多选选择题][大数据应用与服务][易][Flink][ABCD]
+423. Flink的特点包括（）。
+A. 流处理引擎
+B. 可扩展性
+C. 高吞吐量、低延迟
+D. 容错、可靠性
+
+[424][多选选择题][大数据应用与服务][易][Flink][ABD]
+424. Flink的时间窗口有（）。
+A. 滚动窗口
+B. 滑动窗口
+C. 定时窗口
+D. 会话窗口
+
+[425][多选选择题][大数据应用与服务][易][Flink][ABCD]
+425. Flink的兼容性体现在（）。
+A. YARN能够作为Flink集群的资源调度管理器
+B. 能够与Hadoop原有的Mappers和Reduces混合使用
+C. 能够使用Hadoop的格式化输入和输出
+D. 能够从本地获取数据
+
+[426][多选选择题][大数据应用与服务][难][Flink][ABCD]
+426. Flink的缓存机制包含以下哪些内容（）。
+A. 可以使用户在并行函数中很方便的读取本地文件
+B. 通过ExecutionEnvironment注册缓存文件并为其起名
+C. 当程序执行时，Flink自动将文件或目录复制到所有TaskManager节点的本地文件系统
+D. 用户可以从TaskManager节点的本地文件系统访问它
+
+[427][多选选择题][大数据应用与服务][易][Flink][BC]
+427. Flink的核心组件包括（）。
+A. ResourceManager
+B. JobManager
+C. TaskManager
+D. NameNode
+
+[428][多选选择题][大数据应用与服务][易][Flink][BC]
+428. 下面哪些场景不是Flink擅长的（）。
+A. 批处理
+B. 迭代计算
+C. 数据存储
+D. 流处理
+
+[429][多选选择题][大数据应用与服务][中][Flink][ABCD]
+429. Flink的编程模型包括哪几层（）。
+A. SQL
+B. Table API
+C. DataStream API/DataSet API
+D. 有状态数据流处理
+
+[430][多选选择题][大数据应用与服务][中][Flink][AB]
+430. Flink的Sink有哪些类型（）。
+A. Redis Sink
+B. Kafka Sink
+C. ElasticSearch Sink
+D. Hive Sink
+
+[431][多选选择题][大数据应用与服务][易][Flink][ACD]
+431. Flink程序由以下（）组成。
+A. Data Sink数据输出
+B. DataNode数据节点
+C. Transformation算子
+D. Data Source数据源
+
+[432][多选选择题][大数据应用与服务][易][Flink][ABD]
+432. Flink常见的应用场景包括（）。
+A. 数据流水线应用
+B. 事件驱动型应用
+C. 地图应用
+D. 数据分析应用
+
+[433][多选选择题][大数据应用与服务][易][Flink][ABD]
+433. 下面关于Flink的说法正确的是（）。
+A. Flink起源于Stratosphere 项目，该项目是在2010年到2014年间由柏林工业大学、柏林洪堡大学和哈索普拉特纳研究所联合开展的
+B. Flink可以同时支持实时计算和批量计算
+C. Flink不是Apache软件基金会的项目
+D. Flink是Apache软件基金会的5个最大的大数据项目之一
+
+[434][多选选择题][大数据应用与服务][中][Flink][BCD]
+434. 下面关于Flink的描述正确的是（）。
+A. Flink和Spark一样，都是基于磁盘的计算框架
+B. 当全部运行在Hadoop YARN之上时，Flink的性能甚至还要略好于Spark
+C. Flink的流计算性能和Storm差不多，可以支持毫秒级的响应
+D. Spark的市场影响力和社区活跃度明显超过Flink
+
+[435][多选选择题][大数据应用与服务][难][Flink][AD]
+435. 下面关于Flink窗口描述错误的是（）。
+A. 滚动窗口在时间上是重叠的
+B. 滚动窗口在时间上是不重叠的
+C. 滑动窗口之间时间点存在重叠
+D. 滑动窗口之间时间点不存在重叠
+
+[436][多选选择题][大数据应用与服务][中][Flink][BCD]
+436. 关于Flink的架构表述正确的是（）。
+A. Fink存储层支持专有的文件系统
+B. 从部署层来看，Fink不仅支持本地运行，还能在独立集群或者在被YARN或Mesos管理的集群上运行。也能部署在云端
+C. Flink提供两个核心API: Dataset API和DataStream API
+D. DataSet API做批处理，而DataStream API做流处理
+
+[437][多选选择题][大数据应用与服务][易][Flink][AB]
+437. Flink组件中流类型包括（）。
+A. 有界流
+B. 无界流
+C. 字符流
+D. 文件流
+
+[438][多选选择题][大数据应用与服务][易][Flink][BD]
+438. Flink支持的时间操作类型包括（）。
+A. 结束时间
+B. 处理时间
+C. 采集时间
+D. 事件时间
+
+[439][多选选择题][大数据应用与服务][易][Flink][ABCD]
+439. Flink支持的Source包括（）。
+A. 自定义数据读取
+B. 从集合中读取数据
+C. 从文件中读取数据
+D. 从消息列队中读取数据
+
+[440][多选选择题][大数据应用与服务][易][Flume][BCD]
+440. Flume的HTTPSource和Sink组件支持哪些HTTP方法？（）
+A. GET
+B. POST
+C. PUT
+D. DELETE
+
+[441][多选选择题][大数据应用与服务][易][Flume][ABD]
+441. Flume的Channel类型有哪些？（）
+A. Memory Channel
+B. File Channel
+C. Forward Channel
+D. Replicator Channel
+
+[442][多选选择题][大数据应用与服务][中][Flume][ABCD]
+442. Flume可以与其他哪些大数据技术进行集成？（）
+A. Hadoop
+B. Hive
+C. Kafka
+D. Storm
+E. Redis
+
+[443][多选选择题][大数据应用与服务][中][Flume][ABCD]
+443. Flume可以用于哪些类型的数据采集？（）
+A. 结构化数据
+B. 非结构化数据
+C. 日志数据
+D. 实时数据
+
+[444][多选选择题][大数据应用与服务][易][Flume][ABCD]
+444. Flume可以用于哪些方面的数据处理？（）
+A. 数据集中
+B. 数据过滤
+C. 数据聚合
+D. 数据分布式处理
+
+[445][多选选择题][大数据应用与服务][易][Flume][ABCD]
+445. Flume可以应用于哪些数据传输场景？（）
+A. 数据中心之间传输数据
+B. 跨网络传输数据
+C. 日志数据传输
+D. 数据库备份和还原
+
+[446][多选选择题][大数据应用与服务][难][Flume][ABCD]
+446. Flume的拦截器支持哪些操作？（）
+A. 数据过滤
+B. 数据转换
+C. 数据压缩
+D. 数据加密
+E. 数据脱敏
+
+[447][多选选择题][大数据应用与服务][中][Flume][ABC]
+447. Flume的拦截器可以完成哪些操作？（）
+A. 数据过滤
+B. 数据转换
+C. 数据加密
+D. 数据压缩
+
+[448][多选选择题][大数据应用与服务][易][Flume][ABCD]
+448. Flume的可靠性机制包括哪些内容？（）
+A. 数据备份存储
+B. 数据重复传输
+C. 数据校验和
+D. 数据顺序保证
+
+[449][多选选择题][大数据应用与服务][易][Flume][ABC]
+449. Flume的核心组件有哪些？（）
+A. Source
+B. Channel
+C. Sink
+D. Receiver
+
+[450][多选选择题][大数据应用与服务][中][Flume][ABCD]
+450. Flume的Spoolingdirectorysource有何特点？（）
+A. 可处理大文件
+
+B. 可处理多个文件
+C. 可自动滚动文件
+D. 可自动清理旧文件
+
+[451][多选选择题][大数据应用与服务][易][Flume][ABD]
+451. Flume的HTTPSource和Sink组件支持哪些协议？（）
+A. HTTP
+B. HTTPS
+C. Avro
+D. Thrift
+
+[452][多选选择题][大数据应用与服务][中][Hive][ACD]
+452. 下面哪个配置属性用于指定Hive查询的最大并行度（）。
+A. hive.query.parallelism
+B. hive.exec.parallel
+C. hive.query.max.parallel
+D. hive.parallel.query.max
+
+[453][多选选择题][大数据应用与服务][中][Hive][ABD]
+453. 下面哪个配置属性用于设置Hive查询的日志级别（）。
+A. hive.query.log.level
+B. hive.log.query.level
+C. hive.logging.level
+D. hive.query.logging.level
+
+[454][多选选择题][大数据应用与服务][易][Hive][ACD]
+454. 要启用Hive的压缩功能，应该配置哪个属性（）。
+A. hive.compress.enable
+B. hive.execution.compress
+C. hive.compression.codec
+D. hive.enable.compression
+
+[455][多选选择题][大数据应用与服务][易][Hive][ABD]
+455. 要在Hive中启用LLAP（LowLatencyAnalyticalProcessing），哪个配置属性应该设置为true（）。
+A. hive.llap.enabled
+B. hive.enable.llap
+C. hive.execution.llap.enabled
+D. hive.llap.execution.enabled
+
+[456][多选选择题][大数据应用与服务][易][Hive][ABC]
+456. 要在Hive中配置HDFS的NameNodeURI，应该设置哪个属性（）。
+A. hive.namenode.uri
+B. hive.hdfs.namenode.uri
+C. hive.fs.default.name
+D. hive.default.namenode.uri
+
+[457][多选选择题][大数据应用与服务][易][Hive][ABC]
+457. 在Hive中，以下哪个配置属性用于指定Hive表的默认文件格式（）。
+A. hive.default.input.format
+B. hive.table.default.file.format
+C. hive.default.file.input.format
+D. hive.input.format.default
+
+[458][多选选择题][大数据应用与服务][中][Hive][ABC]
+458. 在Hive中，以下哪个配置属性用于指定HDFS存储位置的根目录（）。
+A. hive.data.root.dir
+B. hive.hdfs.root.dir
+C. hive.storage.root.dir
+D. hive.fs.root.dir
+
+[459][多选选择题][大数据应用与服务][易][Hive][BCD]
+459. 在Hive中，以下哪个配置属性用于设置Hive表的默认压缩格式（）。
+A. hive.default.compress.format
+B. hive.default.compression.codec
+C. hive.table.default.compression
+D. hive.default.table.compression.format
+
+[460][多选选择题][大数据应用与服务][易][Hive][ACD]
+460. 在Hive中，以下哪个配置属性用于启用动态分区（）。
+A. hive.exec.dynamic.partition
+B. hive.optimize.dynamic.partition
+C. hive.dynamic.partition.mode
+D. hive.partition.dynamic.enabled
+
+[461][多选选择题][大数据应用与服务][中][Hive][ABCD]
+461. Hive中的数据类型包括哪些（）。
+A. 整数类型
+B. 字符串类型
+C. 时间类型
+D. 自定义数据类型
+
+[462][多选选择题][大数据应用与服务][易][Hive][CD]
+462. Hive中的数据存储如何分区（）。
+A. HDFS
+B. HBase
+C. MySQL或Derby
+D. Redis
+
+[463][多选选择题][大数据应用与服务][易][Hive][BCD]
+463. Hive中的数据存储是如何分区的（）。
+A. 基于文件大小
+B. 基于日期
+C. 基于列名
+D. 基于文件格式
+
+[464][多选选择题][大数据应用与服务][中][Hive][ABD]
+464. 如果要在Hive中启用用户定义的聚合函数（UDAFs），哪个配置属性应该设置为true（）。
+A. hive.udaf.enable
+B. hive.enable.udafs
+C. hive.udaf.support
+D. hive.use.udaf
+
+[465][多选选择题][大数据应用与服务][易][Hive][ACD]
+465. 如果要在Hive中启用事务支持，哪个配置属性应该设置为true（）。
+A. hive.transaction.enabled
+B. hive.support.transactions
+C. hive.txn.manager
+D. hive.enable.txn
+
+[466][多选选择题][大数据应用与服务][易][Hive][BDC]
+466. 如果要在Hive中启用列级别的权限控制，哪个配置属性应该设置为true（）。
+A. hive.column.level.security
+B. hive.security.column.authorization.enabled
+C. hive.enable.column.level.security
+D. hive.column.authorization.enabled
+
+[467][多选选择题][大数据应用与服务][易][Hive][ACD]
+467. 要配置Hive的元数据存储连接字符串，应该设置哪个属性（）。
+A. hive.metastore.uri
+B. hive.metastore.connection
+C. hive.metastore.jdbc.url
+D. hive.metastore.connection.url
+
+[468][多选选择题][大数据应用与服务][易][Hive][ABD]
+468. 要配置Hive的元数据存储用户名，应该设置哪个属性（）。
+A. hive.metastore.user
+B. hive.metastore.username
+C. hive.metastore.db.user
+D. hive.metastore.connection.username
+
+[469][多选选择题][大数据应用与服务][中][Hive][ABD]
+469. 要启用Hive的Tez执行引擎，应该配置哪个属性（）。
+A. hive.execution.engine
+B. hive.exec.engine
+C. hive.tez.enable
+D. hive.use.tez
+
+[470][多选选择题][大数据应用与服务][中][Hive][ABC]
+470. Hive的查询优化是通过什么实现的（）。
+A. Tez
+
+B. MapReduce
+C. Spark
+D. Flink
+
+[471][多选选择题][大数据应用与服务][易][Hive][AC]
+471. Hive的分区和桶的主要区别是什么（）。
+A. 分区是物理存储层面的，而桶是逻辑存储层面的
+B. 分区是逻辑存储层面的，而桶是物理存储层面的
+C. 分区是由Hive Metastore管理的，而桶是用户自定义的
+D. 分区和桶在Hive中没有区别
+
+[472][多选选择题][大数据应用与服务][易][Hive][ABCD]
+472. Hive支持哪种数据存储格式（）。
+A. CSV
+B. JSON
+C. Parquet
+D. Avro
+
+[473][多选选择题][大数据应用与服务][中][Hive][CD]
+473. Hive中的Bucketing是什么（）。
+A. 一种数据压缩技术
+B. 一种数据分区技术
+C. 一种数据排序技术
+D. 一种数据存储技术
+
+[474][多选选择题][大数据应用与服务][中][Hive][ABC]
+474. Hive的数据存储是如何组织的（）。
+A. 表
+B. 分区
+C. 桶（Bucket）
+D. 列族（Column Family）
+
+[475][多选选择题][大数据应用与服务][易][Hive][ABC]
+475. Hive中的哪个配置属性用于指定Hive表的默认存储格式（）。
+A. hive.default.storage.format
+B. hive.default.file.format
+C. hive.default.format
+D. hive.default.serde.format
+
+[476][多选选择题][大数据应用与服务][易][Hive][ACD]
+476. Hive中的哪个组件负责将HQL语句翻译成MapReduce任务（）。
+A. Query Optimizer
+B. Query Executor
+C. Query Compiler
+D. Query Driver
+
+[477][多选选择题][大数据应用与服务][中][Hive][ACD]
+477. Hive中的哪个组件负责将HQL语句翻译成Tez或MapReduce任务（）。
+A. Query Optimizer
+B. Query Executor
+C. Query Compiler
+D. Query Driver
+
+[478][多选选择题][大数据应用与服务][中][Hive][ABC]
+478. Hive中的分区是如何定义的（）。
+A. 在表的创建时定义
+B. 在查询时动态定义
+C. 在元数据存储中定义
+D. 在表的插入操作中定义
+
+[479][多选选择题][大数据应用与服务][中][Hive][ACD]
+479. 如果要在Hive中启用动态分区插入，哪个配置属性应该设置为true（）。
+A. hive.dynamic.partition.insert.enable
+B. hive.partition.insert.dynamic
+C. hive.enable.dynamic.partition.insert
+D. hive.dynamic.insert.enable
+
+[480][多选选择题][大数据应用与服务][易][Docker][ACD]
+480. Docker的常用镜像命令有（）。
+A. COPY
+B. DELETE
+C. RUN
+D. FROM
+
+[481][多选选择题][大数据应用与服务][中][Docker][BCE]
+481. 下列关于Docker的操作命令正确的有（）。
+A. docker delete
+B. docker import
+C. docker search
+D. docker list
+E. docker images
+
+[482][多选选择题][大数据应用与服务][易][Docker][ABCE]
+482. 使用dockerstats命令可以显示的容器信息有（）。
+A. 内存
+B. 网络
+C. CPU
+D. 端口
+E. 存储
+
+[483][多选选择题][大数据应用与服务][易][Docker][ABCD]
+483. 使用dockerps命令可以查看到的信息有（）。
+A. 容器ID
+
+B. 镜像名称
+C. 容器的端口
+D. 生存时间
+E. 环境变量
+
+[484][多选选择题][大数据应用与服务][易][Docker][ABCD]
+484. 利用数据卷容器可以对其中的数据卷进行（）操作。
+A. 备份
+B. 恢复
+C. 压缩
+D. 迁移
+
+[485][多选选择题][大数据应用与服务][易][Docker][CDE]
+485. 后端容器化环境部署中使用的数据库一般有（）。
+A. access
+B. kafka
+C. Redis
+D. MySQL
+E. MongoDB
+
+[486][多选选择题][大数据应用与服务][中][Docker][ABCD]
+486. 管理自定义的网桥网络的操作命令有（）。
+A. docker network create
+B. docker network connect
+C. docker network disconnect
+D. docker network rm
+
+[487][多选选择题][大数据应用与服务][中][Docker][ABD]
+487. 关于Docker容器的run命令，下列参数匹配正确的有（）。
+A. d:在后台运行容器
+B. i:已交互模式运行容器
+C. p:随机端口映射
+D. h:指定容器的hostname
+
+[488][多选选择题][大数据应用与服务][中][Docker][ABC]
+488. 关于dockerbuild命令支持的选项，下列匹配正确的有（）。
+A. network:指定run命令时网络模式
+B. f:dockerfile名称
+C. add-host:添加自定义的主机名到IP的映射
+D. label:配置镜像的标签
+
+[489][多选选择题][大数据应用与服务][易][Docker][BCD]
+489. 创建镜像的主要方法有（）。
+A. 基于本地文件导入
+B. 基于本地模板导入
+C. 基于已有镜像的容器创建
+D. 基于Dockerfile创建
+
+[490][多选选择题][大数据应用与服务][易][Docker][BC]
+490. 查看Docker容器的子命令有（）。
+A. display
+B. stats
+C. inspect
+D. list
+
+[491][多选选择题][大数据应用与服务][易][Docker][ABCD]
+491. nginx可以提供的功能有（）。
+A. 作为HTTP服务器
+B. 作为负载均衡服务器
+C. 作为邮件代理服务器
+D. 作为反向代理服务器
+
+[492][多选选择题][大数据应用与服务][易][Docker][ABCDE]
+492. Docker容器的重要操作有（）。
+A. 创建
+B. 删除
+C. 启动
+D. 停止
+E. 迁移
+
+[493][多选选择题][大数据应用与服务][易][Docker][ABCD]
+493. Docker在开发和运维过程中具有的优势有（）。
+A. 更快速的交付和部署
+B. 更高效的资源利用
+C. 更轻松的迁移扩展
+D. 更简单的更新管理
+
+[494][多选选择题][大数据应用与服务][易][Docker][ABC]
+494. Docker允许映射容器内应用的服务端口到本地宿主主机，主要方式有（）。
+A. 映射所有接口地址
+B. 映射到指定地址的指定端口
+C. 映射到指定地址的任意端口
+D. 映射到任意地址的指定端口
+
+[495][多选选择题][大数据应用与服务][易][Docker][ABC]
+495. Docker数据卷的操作有（）。
+A. docker volume create
+B. docker volume inspect
+C. docker volume rm
+D. docker volume save
+
+[496][多选选择题][大数据应用与服务][易][Docker][ABCDE]
+496. Docker的网络类型有（）。
+A. bridge
+B. overlay
+C. host
+D. macvlan
+E. none
+
+[497][多选选择题][大数据应用与服务][易][Docker][ABCDE]
+497. Docker可以解决的问题有（）。
+A. 固化配置，提高效率
+B. 自动化CI/CD流程
+C. 应用隔离
+D. 自动化扩容/缩容
+E. 节约成本，一体化管理
+
+[498][多选选择题][大数据应用与服务][易][Docker][ABCDE]
+498. Docker容器的操作状态有（）。
+A. 初建状态
+B. 运行状态
+C. 停止状态
+D. 挂起状态
+E. 删除状态
+
+[499][多选选择题][大数据应用与服务][易][Docker][ACD]
+499. Docker的核心概念包括（）。
+A. 镜像
+B. 主机
+C. 容器
+D. 仓库
+E. 引擎
+
+[500][多选选择题][大数据应用与服务][易][Docker][BCDE]
+500. 下列关于容器操作命令匹配正确的有（）。
+A. 创建容器：docker add
+B. 启动容器：docker start
+C. 删除容器：docker rm
+D. 导出容器：docker export
+E. 暂停容器：docker pause
+
+[501][多选选择题][大数据应用与服务][中][Docker][BE]
+501. 下列关于镜像操作命令匹配正确的有（）。
+A. 获取镜像：docker push
+B. 查看镜像：docker image
+C. 创建镜像：docker create
+D. 上传镜像：docker upload
+E. 查找镜像：docker search
+
+[502][多选选择题][大数据应用与服务][中][Docker][BCDE]
+502. Dockerfile配置文件中的指令包括（）。
+
+A. ENABLE
+B. VOLUME
+C. SHELL
+D. ADD
+E. ARG
+
+[503][多选选择题][大数据应用与服务][中][Docker][ABC]
+503. Docker的常用容器命令有（）。
+A. build
+B. run
+C. push
+D. get
+E. list
+
+[504][多选选择题][大数据应用与服务][难][ZooKeeper][ABD]
+504. 关于ZooKeeper顺序节点的说法不正确的是（）。
+A. 创建顺序节点的命令为：create /test value1
+B. 创建顺序节点时不能连续执行创建命令，否者报错节点已存在
+C. 通过顺序节点，可以创建分布式系统唯一ID
+D. 顺序节点的序号能无限增加
+
+[505][多选选择题][大数据应用与服务][难][ZooKeeper][ABC]
+505. 下列选项（）是ZooKeeper的应用场景。
+A. Master选举
+B. 分布式锁
+C. 分布式协调/通知
+D. 存储非关系型数据
+
+[506][多选选择题][大数据应用与服务][易][ZooKeeper][ABC]
+506. 下列有关ZooKeeper中的节点路径说法正确的是（）。
+A. 节点路径可以是临时节点
+B. 节点路径可以是持久节点
+C. 临时节点会话结束后自动删除
+D. 临时节点不会自动删除
+
+[507][多选选择题][大数据应用与服务][易][ZooKeeper][CD]
+507. ZooKeeper的集群中的Leader节点的选举是通过以下（）方式实现。
+A. 随机选择
+B. 抢占式
+C. 共识机制
+D. 选举算法
+
+[508][多选选择题][大数据应用与服务][易][ZooKeeper][ABCD]
+508. ZooKeeper中的ACL（AccessControlList）用于（）。
+A. 控制节点的访问权限
+B. 控制节点的读写权限
+C. 控制节点的删除权限
+D. 控制节点的创建权限
+
+[509][多选选择题][大数据应用与服务][易][ZooKeeper][AC]
+509. ZooKeeper中的SEQUENTIAL节点的特点是（）。
+A. 有序节点
+B. 无序节点
+C. 节点名称自动递增
+D. 节点名称不自动递增
+
+[510][多选选择题][大数据应用与服务][中][ZooKeeper][AD]
+510. ZooKeeper中的Watcher机制是通过以下（）方式实现。
+A. 回调函数
+B. 轮询机制
+C. 线程池
+D. 事件驱动
+
+[511][多选选择题][大数据应用与服务][中][ZooKeeper][ABCD]
+511. ZooKeeper中的节点类型包括（）。
+A. 持久节点
+B. 临时节点
+C. 有序节点
+D. 临时有序节点
+
+[512][多选选择题][大数据应用与服务][中][ZooKeeper][ABD]
+512. ZooKeeper中的事务操作可以保证（）特性。
+A. 原子性
+B. 一致性
+C. 隔离性
+D. 持久性
+
+[513][多选选择题][大数据应用与服务][中][ZooKeeper][ABCD]
+513. ZooKeeper中的数据节点可以存储的数据类型包括（）。
+A. 字符串
+B. 整数
+C. 浮点数
+D. 二进制数据
+
+[514][多选选择题][大数据应用与服务][易][ZooKeeper][ABC]
+514. 关于ZooKeeper的特性说法正确的是（）。
+A. 能改变ZooKeeper服务器状态的操作称为事务操作
+B. 是版本机制有效避免了数据更新时出现的先后顺序问题
+C. 当节点发生变化时，通过watcher机制，可以让客户端得到通知
+D. watch能触发多次
+
+[515][判断题][大数据应用与服务][难][Kafka][N]
+515. （）Kafka的消息传递保证是“仅一次”（Exactly Once）。
+
+[516][判断题][大数据应用与服务][中][Kafka][Y]
+516. （）Kafka的消息传递是基于TCP/IP协议的。
+
+[517][判断题][大数据应用与服务][中][Kafka][Y]
+517. （）Kafka的消息是持久化存储的，可以长期保存。
+
+[518][判断题][大数据应用与服务][中][Kafka][Y]
+518. （）Kafka的消息以先进先出（FIFO）的方式进行处理。
+
+[519][判断题][大数据应用与服务][易][Kafka][N]
+519. （）Kafka是一个开源的分布式流处理平台。
+
+[520][判断题][大数据应用与服务][中][Kafka][N]
+520. （）Kafka的消息传递可以保证消息的安全性。
+
+[521][判断题][大数据应用与服务][中][Kafka][Y]
+521. （）Kafka的消息传递可以保证消息的有序性。
+
+[522][判断题][大数据应用与服务][中][Kafka][Y]
+522. （）Kafka的消息传递可以保证消息的低延迟。
+
+[523][判断题][大数据应用与服务][难][Kafka][Y]
+523. （）Kafka的消费者可以动态加入或退出消费者组。
+
+[524][判断题][大数据应用与服务][中][Kafka][Y]
+524. （）Kafka的消息传递可以保证消息的不可变性。
+
+[525][判断题][大数据应用与服务][中][Kafka][N]
+525. （）Kafka的消息传递可以保证消息的幂等性。
+
+[526][判断题][大数据应用与服务][易][Kafka][Y]
+526. （）Kafka的消息传递可以保证消息的完整性。
+
+[527][判断题][大数据应用与服务][难][Kafka][Y]
+527. （）Kafka的消费者可以以多线程的方式并行消费消息。
+
+[528][判断题][大数据应用与服务][中][Kafka][Y]
+528. （）Kafka的消息传递可以保证消息的可靠性传递。
+
+[529][判断题][大数据应用与服务][难][Kafka][N]
+529. （）Kafka的消息传递是基于WebSocket协议的。
+
+[530][判断题][大数据应用与服务][中][Kafka][Y]
+530. （）Kafka的消息消费可以使用手动提交偏移量的方式。
+
+[531][判断题][大数据应用与服务][中][Kafka][N]
+531. （）Kafka的消息传递是基于UDP协议的。
+
+[532][判断题][大数据应用与服务][难][Kafka][Y]
+532. （）Kafka的消息消费可以使用轮询方式进行。
+
+[533][判断题][大数据应用与服务][中][Kafka][Y]
+533. （）Kafka的消息传递可以保证消息的顺序性。
+
+[534][判断题][大数据应用与服务][中][Kafka][Y]
+534. （）Kafka的消息传递是基于发布-订阅模式的。
+
+[535][判断题][大数据应用与服务][易][Kafka][N]
+535. （）Kafka的消费者组中的每个消费者可以独立地消费消息。
+
+[536][判断题][大数据应用与服务][易][Kafka][Y]
+536. （）Kafka的消费者可以从指定的偏移量开始消费消息。
+
+[537][判断题][大数据应用与服务][中][Kafka][Y]
+537. （）Kafka的生产者可以选择将消息发送到指定的分区。
+
+[538][判断题][大数据应用与服务][中][Spark][N]
+538. （）Spark SQL可以通过JDBC从关系数据库中读取数据的方式创建DataFrame，通过对DataFrame进行一系列的操作后，不可以将数据重新写入到关系数据库中。
+
+[539][判断题][大数据应用与服务][中][Spark][N]
+539. （）Spark Streaming中，不可以通过RDD的转换算子生成新的DStream。
+
+[540][判断题][大数据应用与服务][中][Spark][N]
+540. （）在Spark Core中,reduce()函数可以将 RDD 中的元素进行聚合,并返回新的RDD。
+
+[541][判断题][大数据应用与服务][难][Spark][N]
+541. （）按照任务划分，回归模型不是机器学习模型。
+
+[542][判断题][大数据应用与服务][难][Spark][Y]
+542. （）卡夫选择器不是MLlib 的特征选择方法。
+
+[543][判断题][大数据应用与服务][难][Spark][Y]
+543. （）RDD采用了惰性调用，即在RDD的处理过程中，真正的计算发生在RDD的“行动”操作。
+
+[544][判断题][大数据应用与服务][中][Spark][Y]
+544. （）Spark Master HA中主从切换过程不会影响集群已有的作业运行。 
+
+[545][判断题][大数据应用与服务][易][Spark][N]
+545. （）部署Spark高可用集群不需要用到 Zookeeper服务。
+
+[546][判断题][大数据应用与服务][易][Spark][Y]
+546. （）Spark比Hadoop计算的速度快。
+
+[547][判断题][大数据应用与服务][中][Spark][N]
+547. （）窄依赖是划分Stage的依据。
+
+[548][判断题][大数据应用与服务][易][Spark][Y]
+548. （）宽依赖是指每一个父RDD的分区最多被子RDD的一个分区使用。
+
+[549][判断题][大数据应用与服务][中][Spark][Y]
+549. （）Spark ML提供特征transformer和机器学习模型两种类型的transformers。
+
+[550][判断题][大数据应用与服务][难][Spark][Y]
+550. （）Pipeline被设计用来管理一系列的阶段，每一个阶段都由PipelineStage来表示。
+
+[551][判断题][大数据应用与服务][中][Spark][Y]
+551. （）Spark Streaming支持RDD的所有算子。
+
+[552][判断题][大数据应用与服务][中][Spark][Y]
+552. （）构造数据Schema模式可以添加数据的列名称。
+
+[553][判断题][大数据应用与服务][易][Spark][Y]
+553. （）standalone典型的Mater/slave模式中Master可能存在单点故障。
+
+[554][判断题][大数据应用与服务][中][Spark][Y]
+554. （）RDD之间是窄依赖关系可分为一个stage，RDD之间是宽依赖关系应分为不同的stage。
+
+[555][判断题][大数据应用与服务][中][Spark][Y]
+555. （）在SparkSQL中以使用DataFrame的API或SQL语句对DataFrame进行数据统计操作。
+
+[556][判断题][大数据应用与服务][中][Spark][N]
+556. （）Spark Core中的shufle操作是对数据进行过滤的一种方式。
+
+[557][判断题][大数据应用与服务][易][Spark][N]
+557. （）在SparkSQL中DataFrame支持随机访问。
+
+[558][判断题][大数据应用与服务][中][Spark][Y]
+558. （）在SparkSQL中可以使用DataFrame 的API或SQL语句对DataFrame进行数据连接操作。
+
+[559][判断题][大数据应用与服务][中][Spark][Y]
+559. （）DStream的内部结构是由一系列连续的RDD组成，每个RDD都是一小段时间分隔开来的数据集。 [560][判断题][大数据应用与服务][中][Spark][Y]
+
+560. （）在Spark Streaming中，DStream的输出操作是真正触发DStream上所有转换操作进行计算。
+
+[561][判断题][大数据应用与服务][中][Spark][Y]
+561. （）在Spark SQL中，若想要使用SQL风格操作，则需要提前将 DataFrame注册成一张临时表。
+
+[562][判断题][大数据应用与服务][中][Spark][Y]
+562. （）在Spark SQL中，可以利用反射机制来推断包含特定类型对象的Schema，从而将已知数据结构的RDD转换成DataFrame。
+
+[563][判断题][大数据应用与服务][中][Sqoop][Y]
+563. （）在导入开始之前,Sqoop 使用 JDBC 来检查将要导入的表,检索出表中所有的列以及列的 SQL 数据类型。
+
+[564][判断题][大数据应用与服务][易][Sqoop][Y]
+564. （）Sqoop的主要功能是导入数据和导出数据。
+
+[565][判断题][大数据应用与服务][易][Sqoop][Y]
+565. （）Sqoop是上款开源的工具，主要用于在hadoop与传统数据库间进行数据的传递。
+
+[566][判断题][大数据应用与服务][易][Sqoop][Y]
+566. （）Sqoop是apache旗下一款“hadoop和关系数据库服务器之间传送数据”的工具。
+
+[567][判断题][大数据应用与服务][易][Sqoop][N]
+567. （）Sqoop数据导出的时间不取决数据量，一般都是固定时长。
+
+[568][判断题][大数据应用与服务][易][Sqoop][N]
+568. （）Sqoop 导出与导入是相反的操作,也就是将关系型数据库中的数据导入到 HDFS 文件系统中。
+
+[569][判断题][大数据应用与服务][易][Sqoop][N]
+569. （）Sqoop1和Sqoop2两个版本是完全兼容的。
+
+[570][判断题][大数据应用与服务][易][Sqoop][Y]
+570. （）Sqoop是Sql-to-hadoop。
+
+[571][判断题][大数据应用与服务][易][Sqoop][N]
+571. （）Sqoop 导入指的是将数据从 HDFS 迁移到关系型数据库。
+
+[572][判断题][大数据应用与服务][中][Sqoop][Y]
+572. （）Sqoop 从 Hive 表导出 MySQL 表时,首先需要在 MySQL 中创建表结构。
+
+[573][判断题][大数据应用与服务][中][Sqoop][Y]
+573. （）如果指定了“ \n” 为 Sqoop 导入的换行符,当 MySQL 的某个 string 字段的值如果包含了“ \n”, 则会导致 Sqoop 导入多出一行记录。
+
+[574][判断题][大数据应用与服务][中][Hadoop][Y]
+574. （）FlinkonK8s的原生模式，支持会话集群、应用集群两种核心部署模式，适配不同的业务场景。
+
+[575][判断题][大数据应用与服务][中][Hadoop][N]
+575. （）Secondary namenode就是namenode出现问题时的备用节点。
+
+[576][判断题][大数据应用与服务][中][Hadoop][Y]
+576. （）HADOOP HA通过主备NameNode解决单点故障问题，如果主NameNode发生故障，则切换到备 NameNode上。
+
+[577][判断题][大数据应用与服务][中][Hadoop][N]
+577. （）因为 HDFS 有多个副本，所以 NameNode 是不存在单点问题的。
+
+[578][判断题][大数据应用与服务][中][Hadoop][N]
+578. （）Hadoop 是 Java 开发的，所以 MapReduce 只支持 Java 语言编写。
+
+[579][判断题][大数据应用与服务][中][Hadoop][Y]
+579. （）大数据的数据类型丰富，包括结构化数据、半结构化数据和非结构化数据。
+
+[580][判断题][大数据应用与服务][中][Hadoop][N]
+580. （）大数据处理速度快，但时效性要求却很低。
+
+[581][判断题][大数据应用与服务][中][Hadoop][N]
+581. （）“大数据”是指存储量超过 100TB 的数据集。
+
+[582][判断题][大数据应用与服务][中][Hadoop][N]
+582. （）Hadoop框架是用Java实现的，所以MapReduce应用程序则一定要用Java来写。
+
+[583][判断题][大数据应用与服务][中][Hadoop][Y]
+583. （）HDFS中每个数据节点会定期向名称节点发送信息，向名称节点报告自己的状态。
+
+[584][判断题][大数据应用与服务][中][Hadoop][N]
+584. （）如果NameNode意外终止，SecondaryNameNode会接替它使集群继续工作。
+
+[585][判断题][大数据应用与服务][中][Hadoop][Y]
+585. （）MapReduce设计的一个理念就是“计算向数据靠拢”，而不是“数据向计算靠拢”，因为移动数据需要大量的网络传输开销。
+
+[586][判断题][大数据应用与服务][中][Hadoop][Y]
+586. （）安装完全分布式Apache  Hadoop的核心配置文件有core-site.xml,hdfs-site.xml,mapred-site.xml,yarn-site.xml。
+
+[587][判断题][大数据应用与服务][中][Hadoop][N]
+587. （）Kafka的分区重分配过程中，会先删除旧副本，再创建新的副本，会短暂影响业务的正常读写。
+
+[588][判断题][大数据应用与服务][中][Hadoop][Y]
+588. （）Flink的异步IO算子，主要用于解决流处理中访问外部系统时的IO阻塞问题，提升作业的整体吞吐量。
+
+[589][判断题][大数据应用与服务][中][Hadoop][Y]
+589. （）HDFS的NameNode联邦机制，通过多个NameNode分管不同的命名空间，解决了单NameNode的内存瓶颈问题。
+
+[590][判断题][大数据应用与服务][中][Hadoop][N]
+590. （）FlinkSQL中的物化视图会将查询结果预计算并持久化，但由于流数据的动态性，不支持自动更新，需手动触发刷新。
+
+[591][判断题][大数据应用与服务][中][Hadoop][N]
+591. （）ApacheIceberg的隐藏分区功能要求用户必须在SQL中指定物理分区路径（如year=2023）才能生效，无法通过业务字段自动映射。
+
+[592][判断题][大数据应用与服务][中][Hadoop][Y]
+592. （）YARN的节点标签功能，可以将集群节点划分为不同的分组，实现作业的定向调度，比如将CPU密集型作业调度到高性能节点。
+
+[593][判断题][大数据应用与服务][中][Hadoop][N]
+593. （）Spark的累加器可以在Executor端读取结果，支持在算子内部查看累加进度。
+
+[594][判断题][大数据应用与服务][中][Hadoop][N]
+594. （）Flink的Checkpoint和Savepoint都是自动触发的，主要用于故障恢复，无法用于作业升级。
+
+[595][判断题][大数据应用与服务][中][Hadoop][N]
+595. （）Kafka的日志段的索引文件采用稠密索引设计，目的是为了提升查找消息的精度。
+
+[596][判断题][大数据应用与服务][中][Hadoop][Y]
+596. （）ZooKeeper的ZAB协议，在崩溃恢复模式下，会保证所有已经提交的Proposal都被所有节点提交，同时丢弃未提交的Proposal。
+
+[597][判断题][大数据应用与服务][中][Hadoop][Y]
+597. （）Hive的物化视图可以自动基于查询进行重写，无需用户修改SQL语句，就能利用预计算的结果加速查询。
+
+[598][判断题][大数据应用与服务][中][Hadoop][N]
+598. （）SparkonK8s的Operator模式仅负责作业的提交和生命周期管理，不支持根据负载进行Executor的动态扩缩容。
+
+[599][判断题][大数据应用与服务][中][Hadoop][Y]
+599. （）Hudi的合并时读（MOR）存储类型，在数据写入时只写增量日志文件，合并操作在读取时触发，适合高吞吐的实时写入场景。
+
+[600][判断题][大数据应用与服务][中][Hadoop][N]
+600. （）Kafka的优先副本选举的目的是提升分区的写入性能，不会改变副本的leader角色。
+
+[601][判断题][大数据应用与服务][中][Hadoop][N]
+601. （）Kafka的消费者在拉取消息时，可以拉取LEO（日志末端偏移）对应的未提交消息，无需等待HW（高水位）更新。
+
+[602][判断题][大数据应用与服务][中][Hadoop][Y]
+602. （）Flink的Checkpoint对齐机制，是为了保证在Exactly-Once语义下，所有算子的状态快照处于同一个数据处理的一致性点。
+
+[603][判断题][大数据应用与服务][中][Hadoop][Y]
+603. （）Hudi的增量查询功能，可以只查询指定时间范围内的变更数据，无需扫描全表，适合增量ETL场景。
+
+[604][判断题][大数据应用与服务][中][Hadoop][N]
+604. （）Flink的批流一体架构中，批处理拥有独立的执行引擎和API，与流处理是完全割裂的两种技术栈，并非流处理的特例。
+
+[605][判断题][大数据应用与服务][中][Hadoop][Y]
+605. （）ApacheRanger是大数据生态的集中式权限管理框架，支持对HDFS、Hive、Kafka、Spark等组件进行细粒度的权限控制。
+
+[606][判断题][大数据应用与服务][中][Hadoop][Y]
+606. （）FlinkSQL的时态表可以关联不断变化的维度表数据，支持基于事件时间的版本关联。
+
+[607][判断题][大数据应用与服务][中][Hadoop][N]
+607. （）Kafka的紧凑主题会保留每个key的最新版本，同时会删除key对应的历史版本数据，当主题存储达到上限时会删除最新的key记录。
+
+[608][判断题][大数据应用与服务][中][Hadoop][N]
+608. （）Kerberos身份认证是基于非对称加密体系的双向认证流程，利用公私钥对确保了数据传输的机密性。
+
+[609][判断题][大数据应用与服务][中][Hadoop][Y]
+609. （）Flume的ChannelSelector分为复制型和复用型，复制型会将同一个事件发送到所有配置的Channel中，复用型会根据条件将事件发送到匹配的Channel中。
+
+[610][判断题][大数据应用与服务][中][Hadoop][Y]
+610. （）HDFS的纠删码（EC）存储策略，相比副本机制，在相同的数据可靠性下，能大幅降低存储开销。
+
+[611][判断题][大数据应用与服务][中][Hadoop][Y]
+611. （）Kubernetes的StatefulSet控制器，适合部署有状态的大数据组件，能保证稳定的网络标识和持久化存储绑定。
+
+[612][判断题][大数据应用与服务][中][Hadoop][Y]
+612. （）Hive的LLAP（低延迟分析处理）通过常驻的守护进程和内存缓存，提升小查询的执行效率，降低查询延迟。
+
+[613][判断题][大数据应用与服务][中][Hadoop][N]
+613. （）SparkonK8s模式中，Driver以虚拟机形式运行，Executor以Pod形式运行，不支持动态资源调整。 [614][判断题][大数据应用与服务][中][Hadoop][N]
+
+614. （）DeltaLake的ACID事务特性主要面向批处理场景，在流处理写入时无法保证事务一致性，可能产生脏数据。
+
+[615][判断题][大数据应用与服务][中][Hadoop][Y]
+615. （）YARN的CapacityScheduler容量调度器，支持多租户的资源隔离，每个队列的资源下限和上限可以独立配置。
+
+[616][判断题][大数据应用与服务][中][Hadoop][Y]
+616. （）Flume的SinkProcessor可以实现Sink组的故障转移和负载均衡，当一个Sink失败时，自动切换到其他Sink继续写入。
+
+[617][判断题][大数据应用与服务][中][Hadoop][Y]
+617. （）ApacheAtlas可以实现大数据组件的数据血缘追踪，支持可视化展示数据的来源、转换和流向。
+
+[618][判断题][大数据应用与服务][中][Hadoop][N]
+618. （）Kafka的幂等生产者可以保证跨分区、跨会话的消息不重复，实现全局的消息幂等性。
+
+[619][判断题][大数据应用与服务][中][Hadoop][Y]
+619. （）Iceberg的Schema演化功能，支持安全的列新增、重命名、重排序等操作，不会导致历史数据不可读。
+
+[620][判断题][大数据应用与服务][中][Hadoop][Y]
+620. （）ClickHouse是面向OLAP场景的列式存储数据库，支持高吞吐的实时数据写入和亚秒级的查询响应。
+
+[621][判断题][大数据应用与服务][中][Hadoop][Y]
+621. （）ApacheHudi的写时复制（COW）存储类型，在数据更新时会重写整个数据文件，适合读多写少的场景。
+
+[622][判断题][大数据应用与服务][中][Hadoop][Y]
+622. （）实时数仓的Lambda架构，将批处理和流处理分为两条链路，能保证数据的最终一致性，但是存在链路冗余和开发维护成本高的问题。
+
+[623][判断题][大数据应用与服务][中][Hadoop][Y]
+623. （）SparkSQL的UDF函数虽然能够处理复杂嵌套数据类型，但因其无法利用Spark的全阶段代码生成优化，通常性能低于内置函数。
+
+[624][判断题][大数据应用与服务][中][Hadoop][Y]
+624. （）Flink的两阶段提交（2PC）Sink机制要求外部存储系统支持事务或提供幂等写入能力，才能配合实现端到端的Exactly-Once语义。
+
+[625][判断题][大数据应用与服务][中][Hadoop][Y]
+625. （）Spark3.x的自适应执行（AQE）可以在运行时根据ShuffleMap阶段的输出统计信息，动态合并过小的 Shuffle分区或拆分倾斜的分区。
+
+[626][判断题][大数据应用与服务][中][Hadoop][Y]
+626. （）SparkMLlib加载的模型可以通过transform操作直接应用于StructuredStreaming的流式DataFrame，实现实时预测。
+
+[627][判断题][大数据应用与服务][中][Hadoop][Y]
+627. （）Spark的广播变量在Driver端创建后发送到Executor，Executor端只能读取其值，若需更新则必须重新广播并引用新的变量对象。
+
+[628][判断题][大数据应用与服务][中][Hadoop][Y]
+628. （）Spark的ShuffleWrite阶段采用了缓冲机制，数据会先在内存中进行排序或聚合，达到阈值后溢写到磁盘。
+
+[629][判断题][大数据应用与服务][中][Hadoop][Y]
+629. （）Kafka的事务机制允许将生产者发送到多个分区的消息作为原子操作提交，从而保证了跨分区数据的一致性。
+
+[630][判断题][大数据应用与服务][中][Hadoop][Y]
+630. （）SparkSQL的动态分区裁剪（DPP）主要应用于维度表与事实表Join的场景，能够在运行时根据维度表的过滤结果来裁剪事实表的分区。
+
+[631][判断题][大数据应用与服务][中][Hadoop][Y]
+631. （）Hive的严格模式禁止用户执行无分区过滤条件的分区表查询，以防止因误操作导致的大规模全表扫描消耗集群资源。
+
+[632][判断题][大数据应用与服务][中][Hadoop][N]
+632. （）Spark的动态资源分配机制，在任何配置下都必须依赖外部ShuffleService才能防止已完成任务的Shuffle数据因Executor回收而丢失。
+
+[633][判断题][大数据应用与服务][中][Hadoop][N]
+633. （）FlinkCDC在捕获数据库变更时，必须在数据库端安装特定的Agent代理程序，否则无法获取Binlog或 RedoLog数据。
+
+[634][判断题][大数据应用与服务][中][Hadoop][N]
+634. （）在Flink事件时间语义下，Watermark的生成与触发只取决于系统时钟的推进，与流入数据流中携带的 Timestamp字段无关。
+
+[635][判断题][大数据应用与服务][中][Hadoop][N]
+635. （）湖仓一体（Lakehouse）架构中，底层数据湖主要负责非结构化数据存储，而元数据管理和ACID事务特性必须完全依赖外部的关系型数据库来实现。
+
+[636][判断题][大数据应用与服务][易][Flink][Y]
+636. （）Flink可以在本地单机模式下运行，无需搭建集群。
+
+[637][判断题][大数据应用与服务][中][Flink][Y]
+637. （）在Flink中，可以使用Apache Kafka作为数据源和数据接收器
+
+[638][判断题][大数据应用与服务][易][Flink][N]
+638. （）Flink中的算子不能实现对数据流的过滤操作。
+
+[639][判断题][大数据应用与服务][易][Flink][N]
+639. （）Flink是一种用于批处理的开源框架。
+
+[640][判断题][大数据应用与服务][易][Flink][Y]
+640. （）Flink支持精确一次语义（Exactly-Once Semantics）来确保数据处理的精确性和一致性。
+
+[641][判断题][大数据应用与服务][易][Flink][Y]
+641. （）Flink可以与HDFS无缝集成，以便在作业中读写数据。
+
+[642][判断题][大数据应用与服务][中][Flink][N]
+642. （）Flink的容错机制是通过周期性地将应用程序的状态数据保存到外部系统来实现的。
+
+[643][判断题][大数据应用与服务][中][Flink][Y]
+643. （）在Flink中，可以使用Watermark来处理事件时间窗口。
+
+[644][判断题][大数据应用与服务][中][Flink][Y]
+644. （）Flink的状态后端（State Backend）用于管理应用程序的状态数据。
+
+[645][判断题][大数据应用与服务][易][Flink][Y]
+645. （）Flink的事件时间（Event Time）是指事件发生的实际时间。
+
+[646][判断题][大数据应用与服务][易][Flink][Y]
+646. （）Flink的任务管理器（TaskManager）是用于执行用户定义的计算任务的组件。
+
+[647][判断题][大数据应用与服务][中][Flink][N]
+647. （）Flink的批处理模式和流处理模式是完全独立的，不能在同一个应用中同时使用。
+
+[648][判断题][大数据应用与服务][易][Flume][Y]
+648. （）Flume的可靠性机制包括对事件进行多次复制以确保其被成功传输。
+
+[649][判断题][大数据应用与服务][易][Flume][N]
+649. （）Flume的HTTP Source和Sink组件使用HTTP GET方法进行数据传输。
+
+[650][判断题][大数据应用与服务][易][Flume][Y]
+650. （）Flume的可靠性机制可以保证在传输失败时重新传输事件。
+
+[651][判断题][大数据应用与服务][易][Flume][Y]
+651. （）Flume可以在不同的网络拓扑中进行数据传输。
+
+[652][判断题][大数据应用与服务][易][Flume][Y]
+652. （）Flume的数据传输速度与网络带宽成正比。
+
+[653][判断题][大数据应用与服务][中][Flume][Y]
+653. （）Flume的事件可以在不同的组件之间进行转换，例如将Avro事件转换为Thrift事件。
+
+[654][判断题][大数据应用与服务][中][Flume][Y]
+654. （）Flume的Sink组件负责将数据从Channel中读取并写入目标位置。
+
+[655][判断题][大数据应用与服务][易][Flume][N] 
+655. （）Flume是一种分布式文件系统。
+
+[656][判断题][大数据应用与服务][易][Flume][Y]
+656. （）Flume的可靠性机制可以保证在事件被成功传输后才将其从Channel中删除。
+
+[657][判断题][大数据应用与服务][易][Flume][Y]
+657. （）Flume的可靠性机制包括对事件进行多次复制并将其存储在不同的设备上以确保其被成功传输。
+
+[658][判断题][大数据应用与服务][中][Flume][Y]
+658. （）Flume的Thrift事件只能使用Thrift序列化和传输。
+
+[659][判断题][大数据应用与服务][中][Hive][Y] 
+659. （）Hive MetaStore用户管理Hive的元数据。
+
+[660][判断题][大数据应用与服务][易][Hive][Y]
+660. （）Hive中的UDF（User-Defined Functions）是用Java编写的。
+
+[661][判断题][大数据应用与服务][中][Hive][N]
+661. （）Hive中的分区表通常用于跨多个集群节点进行数据分发。
+
+[662][判断题][大数据应用与服务][易][Hive][Y]
+662. （）在Hive中，可以使用LOAD DATA命令将数据导入表中。
+
+[663][判断题][大数据应用与服务][易][Hive][Y]
+663. （）Hive支持图形化用户界面（GUI）来执行查询。
+
+[664][判断题][大数据应用与服务][易][Hive][N]  
+664. （）Hive中的视图是物化的，存储实际数据。
+
+[665][判断题][大数据应用与服务][易][Hive][N] 
+665. （）Hive不需要Hadoop集群来运行。
+
+[666][判断题][大数据应用与服务][易][Hive][N] 
+666. （）Hive的数据存储和查询性能优于HBase。
+
+[667][判断题][大数据应用与服务][易][Hive][Y]
+667. （）Hive支持多种执行引擎，包括MapReduce和Tez。
+
+[668][判断题][大数据应用与服务][易][Hive][Y]
+668. （）Hive中的表是模式化的，需要在创建表时定义表的模式。
+
+[669][判断题][大数据应用与服务][易][Hive][Y]
+669. （）Hive是一种数据仓库工具，用于分析大规模数据。
+
+[670][判断题][大数据应用与服务][易][Hive][Y] 
+670. （）Hive支持嵌套数据结构。
+
+[671][判断题][大数据应用与服务][易][Hive][Y]  
+671. （）Hive中的表可以存储在本地文件系统上。
+
+[672][判断题][大数据应用与服务][中][Hive][Y]
+672. （）Hive将元数据保存在关系数据库中，大大减少了在查询过程中执行语义检查的时间。
+
+[673][判断题][大数据应用与服务][易][Hive][Y]
+673. （）在Hive中，可以使用SHOW TABLES命令列出所有数据库中的表。
+
+[674][判断题][大数据应用与服务][中][Hive][Y]
+674. （）Hive中的数据可以在多个节点上分布式存储。
+
+[675][判断题][大数据应用与服务][易][Hive][N]
+675. （）Hive 中支持对数据的改写和添加（对文本内数据的添加）。
+
+[676][判断题][大数据应用与服务][易][Hive][Y]
+676. （）在Hive中，可以使用JOIN关键字来连接多个表。
+
+[677][判断题][大数据应用与服务][中][Hive][N]
+677. （）hive中包含以下四类数据模型：数据库、表、分区、桶。
+
+[678][判断题][大数据应用与服务][易][Hive][Y] 
+678. （）Hive中的数据可以存储在AWS S3中。
+
+[679][判断题][大数据应用与服务][中][Hive][Y]
+679. （）Hive的数据库、表、分区在HDFS的表现形式是文件夹。
+
+[680][判断题][大数据应用与服务][中][Hive][N]
+680. （）在删除内部表时：内部表的元数据被删除，数据本身不删除。
+
+[681][判断题][大数据应用与服务][中][Hive][N]
+681. （）Hive 是建立在 Hadoop 之上的，所有 Hive 的数据都是存储在 HDFS 中的，而数据库则可以将数据保存在块设备或者本地文件系统中。
+
+[682][判断题][大数据应用与服务][中][Hive][N]
+682. （）当Hive内表的元数据发生变化时，内表的改动修改不会同步给元数据。
+
+[683][判断题][大数据应用与服务][难][Hive][Y]
+683. （）Parquet对于大型查询的类型是高效的，对于扫描特定表格中的特定列的查询，Parquet特别有用。
+
+[684][判断题][大数据应用与服务][中][Hive][Y]
+684. （）COUNT函数搭配GROUP BY不需要开窗也能使用♂。
+
+[685][判断题][大数据应用与服务][中][Hive][N]
+685. （）Hive的默认分隔符是 ^A (\001)，使用的是UTF-8的编码。
+
+[686][判断题][大数据应用与服务][易][Hive][N]
+686. （）Hive查询延迟较于关系型数据库，延迟响一直都是很高的。
+
+[687][判断题][大数据应用与服务][中][Hive][Y]
+687. （）Hive ORC的存储方式：数据按行分块 每块按照列存储。
+
+[688][判断题][大数据应用与服务][易][Hive][N]
+688. （）Hive可以直接存储数据，而不需要底层存储系统。
+
+[689][判断题][大数据应用与服务][易][Docker][N] 
+689. （）Docker是基于硬件的虚拟化。
+
+[690][判断题][大数据应用与服务][易][Docker][N] 
+690. （）Docker不能安装在Mac环境下。
+
+[691][判断题][大数据应用与服务][易][Docker][Y] 
+691. （）Docker是属于C/S架构模式。
+
+[692][判断题][大数据应用与服务][易][Docker][N] 
+692. （）Docker数据存储遵循NTFS文件系统格式。
+
+[693][判断题][大数据应用与服务][易][Docker][Y] 
+693. （）不同的Docker容器之间可以互联。
+
+[694][判断题][大数据应用与服务][易][Docker][N] 
+694. （）Dockerfile不支持以#开头的注释行。
+
+[695][判断题][大数据应用与服务][易][Docker][N]  
+695. （）从远程镜像仓库获取的镜像不可再次修改。
+
+[696][判断题][大数据应用与服务][易][Docker][N]
+696. （）一次只能启动一个容器，否则会出现容器之间的资源冲突。
+
+[697][判断题][大数据应用与服务][易][Docker][Y] 
+697. （）多个容器可以共享宿主机的同一个目录。
+
+[698][判断题][大数据应用与服务][易][Docker][N]
+698. （）Docker Server用于接收并分发Docker Client发起的请求，必须本地部署。
+
+[699][判断题][大数据应用与服务][易][Docker][N] 
+699. （）终止SIGKILL信号的操作命令是kill -6 9001
+
+[700][判断题][大数据应用与服务][易][Docker][Y]
+700. （）只有64位版本的Windows环境才能安装Docker。
+
+[701][判断题][大数据应用与服务][中][ZooKeeper][N]
+701. （）在ZooKeeper中，节点的路径可以包含空格和特殊字符。
+
+[702][判断题][大数据应用与服务][中][ZooKeeper][N]
+702. （）在ZooKeeper的集群中，可以设置多个Leader节点，负责协调其他节点。
+
+[703][判断题][大数据应用与服务][中][ZooKeeper][Y]
+703. （）ZooKeeper Server端中存在一个角色为Leader的节点，其他节点都为Follower。
+
+[704][判断题][大数据应用与服务][易][ZooKeeper][Y]
+704. （）ZooKeeper的节点可以通过ACL（访问控制列表）进行权限控制。
+
+[705][判断题][大数据应用与服务][中][ZooKeeper][N]
+705. （）ZooKeeper的数据读取操作不会触发Watcher事件。
+
+[706][判断题][大数据应用与服务][易][ZooKeeper][Y] 
+706. （）进入ZooKeeper客户端的命令是zkCli.sh。
+
+[707][判断题][大数据应用与服务][中][ZooKeeper][Y]
+707. （）ZooKeeper的Watcher机制可以用于监听节点的变化。
+
+[708][判断题][大数据应用与服务][易][ZooKeeper][Y] 
+708. （）在ZooKeeper中，节点的路径必须是唯一的。
+
+[709][判断题][大数据应用与服务][难][ZooKeeper][Y]
+709. （）ZooKeeper的close命令会关闭当前连接，可用connect 再次连接，不会退出客户端。
+
+[710][判断题][大数据应用与服务][易][ZooKeeper][N] 
+710. （）ZooKeeper用ls命令查看znode的值。
+
+[711][判断题][大数据应用与服务][易][ZooKeeper][Y] 
+711. （）在ZooKeeper中，每个节点都可以存储数据。
+
+[712][判断题][大数据应用与服务][中][ZooKeeper][Y] 
+712. （）ZooKeeper中的数据模型采用树形结构。
